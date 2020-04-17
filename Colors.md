@@ -1,6 +1,6 @@
 <br>
 
-Please note, these colors are a little out of date with respect to LBS. If you're planning to use them a bunch, please ask Ivan to go through and update them to the latest values.
+**2020 Note:** These colors are a little out of date with respect to LBS. If you're planning to use them a bunch, please ask Ivan to go through and update them to the latest values.
 
 
 #### LBS COLORS
