@@ -37,7 +37,7 @@ open -a safari https://github.com/settings/ssh
 
 ### From the App Store
 
-* Transmit 4
+* Transmit 5 (We may need to buy a license, since we were previously using Transmit 4)
 
     To set it up for S3, you'll need to add a rule for CSS. Open Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
 
