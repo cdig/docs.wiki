@@ -20,7 +20,6 @@ Jump to [cd-module](https://github.com/cdig/cd-module/wiki)<br>
 * [[Dev Machine Setup]]
 * [[Screen Recording]]
 * [SR&ED](Guide-to-SR&ED)
-* [[Video Shoot]]
 
 ### Planning
 * [[Evolving Scoring]]
