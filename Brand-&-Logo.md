@@ -23,7 +23,7 @@ The reason we don't ever want to use a dark version of the logo is simple: The l
 <br>
 
 # Logo Background
-**Stick with the website colors unless you have a reason not to: a linear gradient with `#35488d` (darker blue) at the sides and `#3d66b8` (lighter blue) in the center.**
+**Stick with the website colors unless you have a reason not to: a linear gradient with `#384c94` (darker blue) at the sides and `#406abf` (lighter blue) in the center.**
 
 You are _encouraged_ to use this gradient in creative ways — as an angular gradient, or a mesh gradient, or with sharp-edged transitions. Go to town!
 
