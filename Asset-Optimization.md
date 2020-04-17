@@ -115,23 +115,37 @@ All done!
 # Optimizing Video
 
 ### Tools
-Adobe Media Encoder. It's the best tool we've got.
+
+Folks with the Adobe suite can use the Adobe Media Encoder. Folks without it can use [HandBrake](https://handbrake.fr).
+
 
 ### What the format?
 
 ```
 Container: MP4
 Encoding: H.264
-Quality: 22 CRF (Constant Rate Factor) (or Bit Rate: 3000 kbps if CRF is not available)
-Profile: Auto (or High if Auto is not available)
-Level: Auto (or 5.2 if Auto is not available)
+Profile: High
+Level: 5.2
 ```
 
-Also, if the video does not include any camera footage...
+If you're using Adobe, you'll need these settings:
 
 ```
-Tune: Animation
+Bitrate Encoding: VB2 2-pass
+Target Bitrate: 2 mbps
+Max Bitrate: 5 mbps
 ```
+
+Note if you're going to upload your video to Vimeo or YouTube, turn the Target up to `20` and Max up to `100` or so.
+
+If you're using Handbrake, you'll need these settings:
+
+```
+Quality: CRF 22
+Tune: Animation (assuming there's no live-action footage in your video)
+```
+
+Again, if uploading to YouTube or Vimeo, crank the quality up to `CRF 18`.
 
 ### Size it up
 
