@@ -33,7 +33,7 @@ If you're going to change the lighter color, or use a flat background rather tha
 
 If you're using the logo alongside other graphical elements (eg: on the cover of a binder, or next to other logos), go ahead do whatever you need to do to make the logo look good in that context — a contrasting background, no background, whatever.
 
-If you see banding, dither the gradient! (Gradients in Photoshop have an option which is on by default, called _Dither_ — select the Gradient tool and see on the tool properties bar on top, right next to Reverse and Transparency. If that doesn't work, [try this.](http://nomorebanding.com/cache))
+If you see banding, dither the gradient! (Gradients in Photoshop have an option which is on by default, called _Dither_ — select the Gradient tool and see on the tool properties bar on top, right next to Reverse and Transparency.
 
 <br>
 
