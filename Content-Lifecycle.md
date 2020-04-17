@@ -56,7 +56,7 @@ Run the `cdig deploy` command. Your project will be compiled, uploaded, and regi
 
 1. Test your project on the office iPad in portrait orientation. Make sure your cd-maps look good and your SVGAs maintain at least 2 FPS.
 
-1. If you've written any custom CSS or JS, [test it in all supported browsers](cross-browser-testing).
+1. If you've written any custom CSS or JS, test it in all supported browsers.
 
 ### Final Deploy Steps
 
