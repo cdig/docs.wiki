@@ -54,13 +54,7 @@ Download these two programs: [ImageOptim](https://imageoptim.com) and [ImageAlph
 
 ## 1. What format?
 1. If the source of the image is a vector graphic, you should use an SVG.
-   When exporting an SVG from Illustrator, use the settings:
-   * Styling: Presentation Attributes
-   * Font: SVG
-   * Images: Link
-   * Object IDs: Minimal
-   * Decimals: 2
-   * Minify: On
+   When using Illustrator, follow [these drawing and export guidelines](https://docs.google.com/document/d/1eAgSHQpCJVOGu61R5tbCGVrvexb93W7A_zngpyi0A70/edit) 
 
    Run it through ImageOptim in Lossy mode after exporting.
 
@@ -71,7 +65,7 @@ You probably never need to use a GIF. If you think you need a GIF, run it past I
 
 ## 2. Optimize
 
-* JPG: Resize in Photoshop, export with the lowest quality you can afford, then use ImageOptim.
+* JPG: Resize in Photoshop, export at ~95% quality, then use ImageOptim.
 * PNG: Resize in Photoshop, export, use ImageAlpha if it helps, then use ImageOptim.
 
 ### How Do I ImageAlpha?
