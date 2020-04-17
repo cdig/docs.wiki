@@ -161,7 +161,7 @@ Ultimately, we should pursue ideas like in the quote at the top of this section 
 
 These activities can tie in with our media / simulations, so that they're encouraged to build a connection between the material they're learning in our virtual environment, and the real work they perform.
 
-To view and contribute to our growing collection of activity ideas, please go to the [Imagineering Wiki](https://github.com/cdig/imagineering/wiki).
+To view and contribute to our growing collection of activity ideas, please go to the [Idea Bucket](idea-bucket).
 
 #### Assessment
 
