@@ -8,7 +8,7 @@ The default shell changed from bash to zsh. For now, we're going to stick with b
 
 1. First, install Homebrew: https://brew.sh
 
-1. Next, install all our CLI tools: https://github.com/cdig/lunchboxsessions/wiki/CLI-Notes
+1. Next, install all our [CLI tools](cli-notes)
 
 1. AFTER doing the above, Ivan can install the correct dotfiles, configure bashrc, and otherwise get Terminal into good shape.
 
