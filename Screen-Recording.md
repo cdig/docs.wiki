@@ -1,7 +1,5 @@
 # Making our content look good when captured
 
-Capture footage from Chrome, set the browser window to 1920 wide and around 1120 tall, using the size display in the top right when the dev tools are open. The extra height (above 1080) is to hide the loading bar when navigating pages. Set the browser zoom to 150%.
-
 Here are some scripts that can be pasted into the browser console to make things look nice in a video.
 
 ```javascript
