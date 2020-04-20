@@ -1,9 +1,6 @@
-# Making our content look good when captured
-
 Here are some scripts that can be pasted into the browser console to make things look nice in a video.
 
 ```javascript
-
 // Hide the SVGA Settings button
 document.querySelector("[x-gui] > :first-child").style.display = "none";
 
@@ -26,6 +23,12 @@ function tick(){
   requestAnimationFrame(tick);
 };
 requestAnimationFrame(tick);
+
+// Scroll from one spot to another with nicer ease-out than above
+start = window.scrollY
+end = 2000
+time = 3
+LBSTake("Tween")(start, end, time, function(v){window.scrollTo(0,v)})
 ```
 
 # Capturing the screen
@@ -40,3 +43,7 @@ We should use OBS for recording the screen for marketing videos, with the follow
 Known issues:
 * Color accuracy is a little poor, and is affected by the monitor color profile
 * CPU usage is still around 10-15%, which is not ideal — it'd be good to spend MORE CPU for a higher quality result. Though it'd also be good to spend LESS CPU so our dang animations don't stutter so much. Ugh!
+
+# Making our content look good when captured
+
+Capture footage from Chrome, set the browser window to 1920 wide and around 1120 tall, using the size display in the top right when the dev tools are open. The extra height (above 1080) is to hide the loading bar when navigating pages. Set the browser zoom to 150%.
