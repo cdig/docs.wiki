@@ -312,3 +312,7 @@ This might be a neat way to show the accumulation of points over time (spirallin
 https://morphocode.com/location-time-urban-data-visualization/
 
 Excellent time-series datavis examples in this article.
+
+<br>
+
+Catalog of data vis types: https://datavizcatalogue.com/index.html
