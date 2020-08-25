@@ -1,4 +1,6 @@
-We have a few company-wide guidelines for writing. We write in [plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html). We generally follow Associated Press style rules because they're simple and easy to remember.
+These guidelines apply to all public-facing writing, company-wide.
+
+We write in [plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html). We generally follow Associated Press style rules because they're simple and easy to remember.
 
 If you're having trouble solving a particular writing challenge, here are some tips.
 * Look for similar examples from our existing writing, and be consistent.
