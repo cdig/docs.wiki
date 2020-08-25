@@ -8,6 +8,7 @@ If you're having trouble solving a particular writing challenge, here are some t
 * Look for examples in industry publications.
 * See whether it's covered in [Grammar Girl](https://www.quickanddirtytips.com/grammar-girl), the [English Stack Exchange](https://english.stackexchange.com), or [Wikipedia](https://en.wikipedia.org).
 * Search the web for a consensus among good writers.
+
 If you solve a writing problem not covered here, add it to this page to help the rest of us follow your lead.
 
 <br>
