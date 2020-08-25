@@ -13,19 +13,42 @@ If you solve a writing problem not covered here, add it to this page to help the
 
 <br>
 
+* [Content-Specific Tips](#content-specific-tips)
+  * [Objectives](#objectives)
+  * [True or False Questions](#true-or-false-questions)
+  * [Multiple-Choice Questions](#multiple-choice-questions)
 * [Titles](#titles)
 * [Commas](#commas)
 * [Em Dashes](#em-dashes)
-* [Bulleted Lists & Multiple-Choice Questions](#bulleted-lists--multiple-choice-questions)
+* [Bulleted Lists](#bulleted-lists)
 * [Abbreviations](#abbreviations)
 * [Hyphenation](#hyphenation)
 * [Spellings & Diction](#spellings--diction)
 * [Numbers](#numbers)
 * [Mathematical Symbols](#mathematical-symbols)
 * [Units of Measurement](#units-of-measurement)
-* [General Writing Tips](#general-writing-tips)
-  * [Objectives](#objectives)
-  * [True or False Questions](#true-or-false-questions)
+
+<br>
+
+## Content-Specific Tips
+
+#### Objectives
+Objectives need to be written as measurable goals. To do this, use action verbs to begin each objective.
+
+Write objectives so that you could read them imagining the unspoken phrase, "Upon completion of this lesson the learner should be able to..."
+
+Here's a handy list of action verbs.
+
+[List of Measurable Verbs](https://www.clinton.edu/curriculumcommittee/listofmeasurableverbs.cxml)
+
+This is not a CDIG list; there are a few words, like "discuss", that are less measurable than is ideal.
+
+#### True or False Questions
+* Capitalize "True" and "False". No terminal punctuation needed.
+* Most true or false "questions" are actually statements. Don't give them a question mark unless you have actually phrased them as a question!
+
+#### Multiple-Choice Questions
+See [Bulleted Lists](#bulleted-lists).
 
 <br>
 
@@ -57,8 +80,8 @@ To type an em dash, press `option-shift-minus`.
 
 <br>
 
-## Bulleted Lists & Multiple-Choice Questions
-The below applies just as much to lists as m.c. questions, but the terminology is clearer if we talk about questions. Interpret accordingly.
+## Bulleted Lists
+The below applies just as much to lists as multiple-choice questions, but the terminology is clearer if we talk about questions. Interpret accordingly.
 
 * If the question is a full sentence, end it with normal punctuation. If it's not a full sentence, don't add any punctuation at the end.
 * If the question is a full sentence, capitalize the first word in each answer.
@@ -196,22 +219,3 @@ The one exception is the degree symbol, which does not have a space between the 
 * [Grammar Girl: Units of Measure](http://www.quickanddirtytips.com/education/grammar/units-of-measure)
 * [Wikipedia: SI Base Units](https://en.wikipedia.org/wiki/SI_base_unit)
 * [Wikipedia: SI Derived UNits](https://en.wikipedia.org/wiki/SI_derived_unit)
-
-<br>
-
-## General Writing Tips
-
-#### Objectives
-Objectives need to be written as measurable goals. To do this, use action verbs to begin each objective.
-
-Write objectives so that you could read them imagining the unspoken phrase, "Upon completion of this lesson the learner should be able to..."
-
-Here's a handy list of action verbs.
-
-[List of Measurable Verbs](https://www.clinton.edu/curriculumcommittee/listofmeasurableverbs.cxml)
-
-This is not a CDIG list; there are a few words, like "discuss", that are less measurable than is ideal.
-
-#### True or False Questions
-* Capitalize "True" and "False". No terminal punctuation needed.
-* Most true or false "questions" are actually statements. Don't give them a question mark unless you have actually phrased them as a question!
