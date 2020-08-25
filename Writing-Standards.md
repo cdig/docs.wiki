@@ -1,4 +1,12 @@
-We have a few CDIG-wide guidelines for writing. In general, we follow Associated Press style rules because they're simpler and easier to remember. When in doubt, try to find examples of what we've done in other material, and keep it consistent. If you can't find previous examples, look online and try to determine the most common way it's done in industry publications. If you have to do some searching for something not covered here, add your word or phrase to this page, to make sure the rest of us follow your lead.
+We have a few company-wide guidelines for writing. We write in [plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html). We generally follow Associated Press style rules because they're simple and easy to remember.
+
+If you're having trouble solving a particular writing challenge, here are some tips.
+* Look for similar examples from our existing writing, and be consistent.
+* Ask others on the team whether they have a sense of how to solve it.
+* Look for examples in industry publications.
+* See whether it's covered in [Grammar Girl](https://www.quickanddirtytips.com/grammar-girl), the [English Stack Exchange](https://english.stackexchange.com), or [Wikipedia](https://en.wikipedia.org)
+* Search the web for a consensus among good writers.
+If you solve a writing problem not covered here, add it to this page to help the rest of us follow your lead.
 
 <br>
 
