@@ -14,7 +14,7 @@ If you solve a writing problem not covered here, add it to this page to help the
 <br>
 
 * [Content-Specific Tips](#content-specific-tips)
-  * [Objectives](#objectives)
+  * [Lesson Objectives](#lesson-objectives)
   * [True or False Questions](#true-or-false-questions)
   * [Multiple-Choice Questions](#multiple-choice-questions)
 * [Titles](#titles)
@@ -32,16 +32,12 @@ If you solve a writing problem not covered here, add it to this page to help the
 
 ## Content-Specific Tips
 
-#### Objectives
+#### Lesson Objectives
 Objectives need to be written as measurable goals. To do this, use action verbs to begin each objective.
 
-Write objectives so that you could read them imagining the unspoken phrase, "Upon completion of this lesson the learner should be able to..."
+Write objectives so that they could follow the unspoken phrase, "After completing this lesson, you should be able to..."
 
-Here's a handy list of action verbs.
-
-[List of Measurable Verbs](https://www.clinton.edu/curriculumcommittee/listofmeasurableverbs.cxml)
-
-This is not a CDIG list; there are a few words, like "discuss", that are less measurable than is ideal.
+Here's a handy [list of action verbs](https://www.clinton.edu/curriculumcommittee/listofmeasurableverbs.cxml). This is not a CDIG list, and there are a few words, like "discuss", that are less measurable than we'd ideally like.
 
 #### True or False Questions
 * Capitalize "True" and "False". No terminal punctuation needed.
