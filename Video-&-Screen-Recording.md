@@ -24,7 +24,8 @@
 ### General
 * Do not change settings during a shoot. Set them once and leave them alone.
 * The more cameras and microphones, the better! Extra sources mean more coverage, making for an easier edit and more ways to "fix it in post" if something goes wrong.
-* Prefer single long recordings (even if that means cutting out short interruptions / breaks) to many start-stop short recordings. When in doubt, leave the cameras and mics rolling!
+* Prefer single long recordings, especially for audio (even if that means cutting out short interruptions / breaks). Avoid start-stop short recordings. When in doubt, leave the cameras and mics rolling.
+* Make sure all recording devices have ample storage, and are plugged in to power rather than running off battery.
 * Most importantly: test everything before shooting!
 
 ### Audio
@@ -39,9 +40,9 @@
 * You can rack focus, dolly, zoom, and otherwise do camerawork — but be deliberate about it, and if at all possible, have a separate wide-angle camera that never moves.
 
 ### Screen Recording
-* As much as possible, use ScreenFlow on a 5K iMac. Check the recording settings to make sure it's capturing in Lossless mode. Export to ProRes 4444 (short recordings) or ProRes 422 (long recordings).
-* You can also do screen captures on a PC, but the quality is lower. We don't have official recommendations for configuring (eg) OBS, but do adhere to the required [settings](#settings).
-* Try very hard to avoid app/OS GUI (eg: Chrome's top bar, notifications, alert sounds). You can put SVGAs in fullscreen using the Settings button in the top left.
+* As much as possible, use ScreenFlow on a 5K iMac. Check the recording settings to make sure it's capturing in Lossless mode. Export to ProRes 4444 (shorter recordings, like 10 minutes) or ProRes 422 (longer recordings, like an hour hour).
+* You can also do screen captures on a PC, but the quality is lower. We don't have official recommendations for configuring (eg) OBS, but do adhere to the required [settings](#settings) and check settings with Ivan.
+* Try very hard to avoid capturing app/OS GUI (eg: Chrome's top bar, notifications, alert sounds). You can put SVGAs in fullscreen using the Settings button in the top left.
 
 <br>
 
