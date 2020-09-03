@@ -15,7 +15,7 @@
 * Bit Depth: 24 is best, 32 is good, 16 is fine, nothing else is acceptable.
 
 ### General
-* Name clips based on the source (eg. Carl's Laptop.mov, DSLR.mp4), and use simple sequential numbering (eg. DSLR 1.mp4, DSLR 2.mp4). Don't use default names (2020-08-14 11-07-55.mov, DCIM 1239.mp4)
+* Name clips based on the source (eg. Carl's Laptop.mov, DSLR.mp4), and use simple sequential numbering (eg. DSLR 1.mp4, DSLR 2.mp4). Don't use default names (2020-08-14 11-07-55.mov, DCIM 1239.mp4). Use a folder name to identify what project these clips belong to.
 
 <br>
 
