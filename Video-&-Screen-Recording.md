@@ -32,6 +32,8 @@
 * Leave at least 10db of headroom — you don't want spikes to come anywhere close to clipping.
 * Do not use hardware preprocessing, like dynamics compressors or EQ.
 * Eliminate sources of hum, turn off the furnace/AC, don't put mics near things that make noise.
+* If someone is speaking into a dedicated mic (eg: in the sound booth, or wearing a headset or lav) get the mic as close to their mouth as possible, but out of the main channel of air from their mouth and nose.
+* If multiple people are going to be talking, either find a way to completely avoid crosstalk, or give each person a dedicated mic.
 
 ### Video Cameras
 * Set all color balancing to the most neutral / default settings available.
