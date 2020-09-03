@@ -35,7 +35,7 @@
 
 ### Video Cameras
 * Set all color balancing to the most neutral / default settings available.
-* Set the exposure so that there is extra dynamic range at the top and bottom (use a histogram) — low contrast, without pure black or white.
+* Set the exposure so that there is extra dynamic range at the top and bottom (use a histogram) — low contrast, without pure black or white. This is called "shooting flat" because it makes the picture look flat and boring. Perfect for color-correcting in post.
 * Turn off auto exposure, autofocus, and other things that will change camera settings during recording.
 * You can rack focus, dolly, zoom, and otherwise do camerawork — but be deliberate about it, and if at all possible, have a separate wide-angle camera that never moves.
 
