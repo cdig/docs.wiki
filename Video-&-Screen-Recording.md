@@ -42,7 +42,7 @@
 * You can rack focus, dolly, zoom, and otherwise do camerawork — but be deliberate about it, and if at all possible, have a separate wide-angle camera that never moves.
 
 ### Screen Recording
-* As much as possible, use ScreenFlow on a 5K iMac. Check the recording settings to make sure it's capturing in Lossless mode. Export to ProRes 4444 (shorter recordings, like 10 minutes) or ProRes 422 (longer recordings, like an hour hour).
+* As much as possible, use ScreenFlow on a 5K iMac. Check the recording settings to make sure it's capturing in Lossless mode. Export to ProRes 4444 (shorter recordings, like 10 minutes) or ProRes 422 (longer recordings, like an hour).
 * You can also do screen captures on a PC, but the quality is lower. We don't have official recommendations for configuring (eg) OBS, but do adhere to the required [settings](#settings) and check settings with Ivan.
 * Try very hard to avoid capturing app/OS GUI (eg: Chrome's top bar, notifications, alert sounds). You can put SVGAs in fullscreen using the Settings button in the top left.
 
