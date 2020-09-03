@@ -7,6 +7,7 @@ Jump to [cd-module](https://github.com/cdig/cd-module/wiki)<br>
 ### Standards
 * [Brand & Logo](Brand-&-Logo)
 * [[Colors]]
+* [[Video & Screen Recording]]
 * [[Writing Standards]]
 
 ### Content
@@ -18,7 +19,6 @@ Jump to [cd-module](https://github.com/cdig/cd-module/wiki)<br>
 * [[CLI Notes]]
 * [[Class Codes]]
 * [[Dev Machine Setup]]
-* [[Screen Recording]]
 * [SR&ED](Guide-to-SR&ED)
 
 ### Planning
