@@ -24,7 +24,7 @@
 ### General
 * Do not change settings during a shoot. Set them once and leave them alone.
 * The more cameras and microphones, the better! Extra sources mean more coverage, making for an easier edit and more ways to "fix it in post" if something goes wrong.
-* Prefer single long recordings, especially for audio (even if that means cutting out short interruptions / breaks). Avoid start-stop short recordings. When in doubt, leave the cameras and mics rolling.
+* Prefer single long recordings, especially for audio (even if that means recording short interruptions / breaks). Avoid start-stop short recordings. When in doubt, leave the cameras and mics rolling.
 * Make sure all recording devices have ample storage, and are plugged in to power rather than running off battery.
 * Most importantly: test everything before shooting!
 
