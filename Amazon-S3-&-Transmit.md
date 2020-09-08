@@ -1,3 +1,5 @@
+## Versioning
+
 When you update something on S3 (using Transmit), you'll need to append a version number like this: `original-filename.1.png`, `original-file.2.png`, and so forth for each new revision you publish.
 
 This is needed for caching-related reasons. All our stuff in S3 is aggressively cached, both in users' browsers and on content delivery servers around the world. So when you update something, we need to somehow to tell all those caches to use the new thing rather than the old thing. We could tell everything "Hey, this file has changed, dump your cache" — but that is super complex and it costs money every time we do it. The alternative is to just treat each new version as an entirely new asset, by giving it a new file name.
