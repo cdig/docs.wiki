@@ -16,4 +16,4 @@ All our stuff in S3 is aggressively cached, both in users' browsers and on conte
 
 We could tell everything "Hey, this file has changed, dump your cache" — but that is super complex and it costs money every time we do it.
 
-The best approach is to just treat each new version as an entirely new asset, by giving it a new file name. SVGA and cd-module do this for you when you run cdig deploy. Rails does it for me when I deploy the site. But Transmit doesn't do this automatically — so, we'll just have to do it ourselves.
+The best approach is to just treat each new version as an entirely new asset, by giving it a new file name. SVGA and cd-module do this for you when you run `cdig deploy`. Rails does it for me when I deploy the site. But Transmit doesn't do this automatically — so, we'll just have to do it ourselves.
