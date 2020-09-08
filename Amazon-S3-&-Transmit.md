@@ -1,6 +1,6 @@
 ## Versioning
 
-When you update something on S3 (using Transmit), you'll need to append a version number like this: `my-quizzer-image.1.png`, `my-quizzer-image.2.png`, and so forth for each new revision you publish.
+Every time you update something on S3 (using Transmit), you will need to append and increment a version number like this: `my-quizzer-image.1.png`, `my-quizzer-image.2.png`, and so forth for each new revision you publish.
 
 * Always use a `.` as the separator.
 * Always use a number for the version.
