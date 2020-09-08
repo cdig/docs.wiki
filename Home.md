@@ -2,6 +2,8 @@
 
 Use the right sidebar to find your way around.
 
+<br>
+
 **Everything in this wiki is public**, so if we have something sensitive we should put it in Google Docs, Trello, Dropbox, etc.
 
 <br>
