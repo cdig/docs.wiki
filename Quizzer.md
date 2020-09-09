@@ -1,6 +1,8 @@
 <br>
 
-**Disclaimer: A lot of Quizzer content was created before these standards. Going forward we'll hopefully get around to fixing it up, but there is currently content that doesn't conform. We know. Don't @ us.**
+**Disclaimer:** A lot of Quizzer content was created before these standards. Going forward we'll hopefully get around to fixing it up, but there is currently content that doesn't conform. We know. Don't @ us.
+
+**Note:** These are Quizzer-specific standards, that build on the [[Writing Standards]]. Be sure to follow those too when writing questions.
 
 <br>
 
