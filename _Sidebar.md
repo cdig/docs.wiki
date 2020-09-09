@@ -7,6 +7,7 @@ Jump to [cd-module](https://github.com/cdig/cd-module/wiki)<br>
 ### Standards
 * [Brand & Logo](Brand-&-Logo)
 * [[Colors]]
+* [[Quizzer Standards]]
 * [Video & Screen Recording](Video-&-Screen-Recording)
 * [[Writing Standards]]
 
