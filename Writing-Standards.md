@@ -87,7 +87,7 @@ The below applies just as much to lists as multiple-choice questions, but the te
 <br>
 
 ## Abbreviations
-Abbreviations are always capitalized. For instance, NO and NC (Normally Open and Normally Closed). Note that we do not use periods between the letters, following Eaton Vickers' example. Remember, unless there is an exception, treat abbreviations as though they are the complete word they are standing in for.
+Abbreviations are always capitalized. For instance, NO and NC (normally-open and normally-closed). Note that we do not use periods between the letters, following Eaton Vickers' example. Remember, unless there is an exception, treat abbreviations as though they are the complete word they are standing in for.
 
 Units are not abbreviations, and have [their own rules](#units-of-measurement).
 
