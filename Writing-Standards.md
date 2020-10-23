@@ -98,34 +98,34 @@ Hyphens should never be interchanged with dashes (hyphens are shorter than dashe
 
 Words/phrases that are NOT hyphenated:
 * Bidirectional
-* Buildup (This is a single word when used as a noun or adjective. It should be 2 words when used as a verb. Example: Static buildup can damage sensitive electronics. Avoid the build up of static electricity.)
+* Buildup (This is a single word when used as a noun or adjective, and two words when used as a verb. Noun: Static buildup can damage sensitive electronics. Verb: Avoid the build up of static electricity.)
 * Closed center / open center / tandem center
 * Closed loop / open loop
+* High voltage
 * Pressure compensated / pressure compensating
 * Quick coupler
-* Subcircuit (It's correctly written as a single word).
-* High Voltage
+* Subcircuit
 
 Words/phrases that ARE hyphenated:
-* Cross-port relief valves
+* Cross-port relief valve
+* Direct-acting relief valve
 * Electro-hydraulic
 * High-low circuit
-* Meter-in / meter-out (see special exception re: capitalization)
+* Hop-over
+* Lead-free solder
+* Meter-in / meter-out (see also the [capitalization](#hyphen-capitalization) rule below)
 * Normally-closed / normally-open
 * Pilot-operated
 * Pre-charge
 * Solenoid-controlled
 * Spring-loaded
-* Lead-free solder
-* Direct-Acting Relief Valve
 
 ### Hyphen Capitalization
-
-If you are using a hyphen in a title, treat each word in the hyphenation by the regular rules of capitalization. (Capitalize them unless they are on The List That Shall Not Be Capitalized.)
+If you are using a hyphen in a title, treat each word in the hyphenation by the normal [rules](#titles) of title capitalization.
 
 *Special Exception* - Capitalize both words in "Meter-In", for symmetry with "Meter-Out".
 
-Capitalize words at the beginning of a sentence, unless those words are specifically intended to be lower case. Words that are not usually capitalized, but are not intended to be lower case, should still be capitalized. Example: Van Gogh's painting was stolen. (Usually written van Gogh, but ok to write Van Gogh @ beginning of sentence.) However, e.e. cummings' name is expressly not supposed to be capitalized, so don't capitalize it, even to start a sentence. "E.g." is not like that, though, and so it is correct to capitalize the first word/initial.
+Capitalize words at the beginning of a sentence, unless those words are specifically intended to be lower case. Words that are not usually capitalized, but are not intended to be lower case, should still be capitalized. Example: Van Gogh's painting was stolen. (Usually written "van Gogh", but ok to write "Van Gogh" at the beginning of a sentence.) However, e.e. cummings' name is expressly not supposed to be capitalized, so don't capitalize it, even to start a sentence. "E.g." is not like that, though, and so it is correct to capitalize the first word/initial.
 
 *BUT*, try to write sentences so as to not stick "E.g." at the beginning. Might be better to write "Example", instead. Never begin a sentence with e.e. cummings.
 
@@ -138,11 +138,11 @@ For most things, we use the American spelling. Let the following lists guide you
 * Adaptor
 * Aluminum
 * Analog
+* CAN bus (bus isn't part of the proper noun and so does not normally get capitalized.)
 * Center
 * Color
 * Gauge
 * LEDs (plural)
-* CAN bus (bus isn't part of the proper noun and so does not normally get capitalized.)
 
 #### Spellings/Words We Don't Use
 * Inflamable
@@ -173,6 +173,7 @@ For easy copy-pasting. You can also find most of these symbols using the macOS c
 * Root: `√` (`Option-v`)
 * Exponentiation: use `x<sup>2</sup>` to get x<sup>2</sup>
 * Plus-minus: `±` (`Option-Shift-=`)
+* Degrees: `°` (`Option-Shift-8`)
 
 <br>
 
@@ -208,7 +209,7 @@ The one case where it's acceptable to adjust the capitalization of symbols is wh
 #### Space
 There should be a space between a value and its unit. Examples: `10 Ω`, `6 V DC`
 
-The one exception is the degree symbol, which does not have a space between the value and the `°` (`Option-Shift-8`) degree symbol: `10°`, or 22°C.
+The one exception is the degree symbol, which does not have a space between the value and the symbol. Examples: `10°`, `22°C`
 
 #### References
 * [BIPM](https://www.bipm.org/en/publications/si-brochure/section5-1.html) — this is the official standards body that oversees the Metric system.
