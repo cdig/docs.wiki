@@ -151,7 +151,7 @@ For most things, we use the American spelling. Let the following lists guide you
 
 #### One Word or Two?
 * Electrohydraulics (as per Festo)
-* onboard (specific usage - "Proportional directional valves with onboard electronics" as per Eaton. Other usages might still be two words. )
+* Onboard (specific usage - "Proportional directional valves with onboard electronics" as per Eaton. Other usages might still be two words. )
 
 <br>
 
