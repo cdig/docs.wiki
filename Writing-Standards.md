@@ -150,8 +150,8 @@ For most things, we use the American spelling. Let the following lists guide you
 * LED's (unless it is possessive, not plural)
 
 #### One Word or Two?
-*Electrohydraulics (as per Festo)
-*onboard (specific usage - "Proportional directional valves with onboard electronics" as per Eaton. Other usages might still be two words. )
+* Electrohydraulics (as per Festo)
+* onboard (specific usage - "Proportional directional valves with onboard electronics" as per Eaton. Other usages might still be two words. )
 
 <br>
 
