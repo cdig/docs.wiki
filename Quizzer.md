@@ -8,7 +8,10 @@
 
 ## Creating Questions
 
-*Remember, we're always, always trying to test on knowledge. Questions should never be intentionally tricky because of sneaky wording or the question mechanics.*
+### Philosophy
+Remember, we're always, always trying to test on knowledge. Questions should never be intentionally tricky because of sneaky wording or the question mechanics.
+
+We should only create questions based on or synthesized from material covered in the lessons. To put it another way, we do not want to create questions based on material that is only introduced in puzzles, simulations, videos, etc. There are a few reasons for this. One is accessibility: lessons are more usable by people with blindness or low vision, motor skill difficulties, and non-native English speakers. There are also cultural expectations around how quizzes work that differ from how we treat them. If someone takes a quiz and sees something they might not have encountered (eg: because it was introduced in a Match or Miss puzzle and they never happened to randomly encounter that thing), that can be a very emotionally defeating experience. We don't (yet) do a good job coaching expectations about our quizzes, that they are in fact low stakes and, what's more, useful as a learning tool.
 
 ### Select Multiple Answers
 If answers are "A", "B", "C", etc, (we do this a lot on images—e.g. "Which letter indicates a relief valve?".), list the answers alphabetically & don't let them shuffle, so that A will come first. Same if there are numbers that seem to suggest a sequence*. Help the learner out by not making them hunt for the answer they want. 
