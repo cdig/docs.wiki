@@ -21,7 +21,7 @@ If answers are "A", "B", "C", etc, (we do this a lot on images—e.g. "Which let
 
 ### True or False
 
-True or false? (the question) is already implied by the two answers, True and False. Don't repeat it in the prompt. 
+_True or false?_ (the question) is already implied by the two answers, True and False. Don't repeat it in the prompt. 
 
 A true or false prompt is a statement, not a question, so there should not be a question mark at the end of the statement. (If you have a valid exception to this blanket ruling, tell me about it 'cause I am curious.)
 
