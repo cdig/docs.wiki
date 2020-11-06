@@ -200,6 +200,8 @@ pound                     | lb                | Imperial
 pounds per square inch    | psi               | Imperial
 revolutions per minute    | rpm, RPM, r/min   | N/A
 
+If you need to convert from psi to bar, use 14.504. Carl and Mark have agreed on this as our standard, instead of the traditional 14.7, after consulting with some other SMEs.
+
 #### Pluralization
 The symbols are the same whether singular and plural — don't add an "s".
 
