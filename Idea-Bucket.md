@@ -297,3 +297,4 @@ The [Thoughtbot Playbook](https://playbook.thoughtbot.com) and [Valve Employee H
 * Alex: instead of charing for custom content paid-up-front, we include it in the cost of the subscription so that it's amortized over some period.
 * From a client: Allow students to pay for their own account, while still being part of a team
 * From a client: Allow sessions to be assigned to students
+* Make the learning history reset a soft-delete (which converts to a hard delete after, say, 30 days).  We've had a few cases where someone's learning history has been deleted by accident.
