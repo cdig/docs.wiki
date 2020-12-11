@@ -75,3 +75,7 @@ HN Discussion: https://news.ycombinator.com/item?id=15017126
 
 ### Cameras and Lenses
 https://ciechanow.ski/cameras-and-lenses/
+
+### How Corona Virus Spreads
+https://english.elpais.com/society/2020-10-28/a-room-a-bar-and-a-class-how-the-coronavirus-is-spread-through-the-air.html
+Nice use of scrolling and layers to drive a narrative, and to make small changes to a scene easily detectable.
