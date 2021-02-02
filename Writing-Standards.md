@@ -1,8 +1,9 @@
 These guidelines apply to all public-facing writing, company-wide.
 
-We write in [plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html). We generally follow Associated Press style rules because they're simple and easy to remember.
+We write in [plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html). We generally follow Associated Press (AP) style rules because they're simple and easy to remember.
 
 If you're having trouble solving a particular writing challenge, here are some tips.
+* Check these guides first. They're the most up-to-date resource.
 * Look for similar examples from our existing writing, and be consistent.
 * Ask others on the team whether they have a sense of how to solve it.
 * Look for examples in industry publications.
@@ -22,6 +23,7 @@ If you solve a writing problem not covered here, add it to this page to help the
 * [Em Dashes](#em-dashes)
 * [Bulleted Lists](#bulleted-lists)
 * [Abbreviations](#abbreviations)
+* [Adjectives](#adjectives)
 * [Hyphenation](#hyphenation)
 * [Spellings & Diction](#spellings--diction)
 * [One Word or Two?](#one-word-or-two)
@@ -68,6 +70,8 @@ Use the Oxford comma — when you have a list of items, it's the comma that come
 * Bad: `I'd like to thank my parents, Rick Ross and Jay-Z.`
 * Good: `I'd like to thank my parents, Rick Ross, and Jay-Z.`
 
+See also the list of [complex adjectives](#adjectives), which use commas in special ways.
+
 <br>
 
 ## Em Dashes
@@ -94,12 +98,32 @@ Units are not abbreviations, and have [their own rules](#units-of-measurement).
 
 <br>
 
+## Adjectives
+There are two kinds of adjectives: *coordinate* adjectives, and *cumulative* adjectives.
+
+Coordinate adjectives individually modify the noun — words like red, hot, big, empty. You can put commas or "and" between them without changing the meaning (though there are certain arrangements that *feel* worse or better). `A heavy, bulky box` could just as easily be `a bulky, heavy box` or even `a heavy and bulky box`. It's all the same thing.
+
+Cumulative adjectives combine with the noun in a deeper way. You can't add commas or rearrange cumulative adjectives without changing the meaning. When you have a `piston pump` the word `piston` is a cumulative adjective. So if you had `a red piston pump`, you can't rearrange that to `a piston red pump` without changing the meaning.
+
+When putting adjectives together, if one adjective modifies another adjective (rather than modifying the noun), you sometimes need to use a hyphen. For example, `a positive-displacement pump` has a hyphen, because `positive` modifies `displacement`, not `pump`. Sometimes you need to stack these adjectives together. This gets very complex, so rather than going off the deep end with rules and exceptions, we'll just capture examples here:
+
+Here's a list of complex adjectives and how we punctuate them:
+
+* fixed-displacement pump
+* variable-displacement pump
+* positive-displacement pump
+* nonpositive-displacement pump
+* positive, fixed-displacement pump (pos/non first, then fixed/var)
+* nonpositive, variable-displacement pump
+
+<br>
+
 ## Hyphenation
 Hyphens should never be interchanged with dashes (hyphens are shorter than dashes) and should never have spaces around them.
 
 Words/phrases that are NOT hyphenated:
 * Bidirectional
-* Buildup (This is a single word when used as a noun or adjective, and two words when used as a verb. Noun: Static buildup can damage sensitive electronics. Verb: Avoid the build up of static electricity.)
+* Buildup (This is a single word when used as a noun or adjective, and two words when used as a verb. Noun: _Static buildup can damage sensitive electronics_. Verb: _Avoid the build up of static electricity_.)
 * Closed center / open center / tandem center
 * Closed loop / open loop
 * High voltage
@@ -120,6 +144,8 @@ Words/phrases that ARE hyphenated:
 * Pre-charge
 * Solenoid-controlled
 * Spring-loaded
+
+See also the list of [complex adjectives](#adjectives), which use hyphens in special ways.
 
 ### Hyphen Capitalization
 If you are using a hyphen in a title, treat each word in the hyphenation by the normal [rules](#titles) of title capitalization.
