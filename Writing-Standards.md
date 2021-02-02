@@ -234,7 +234,7 @@ Volts (DC)                | DC 12 V           | SI (Metric)
 If you need to convert from psi to bar, use 14.504. Carl and Mark have agreed on this as our standard, instead of the traditional 14.7, after consulting with some other SMEs.
 
 #### Pluralization
-The symbols are the same whether singular and plural — don't add an "s".
+The symbols are the same whether singular or plural — don't add an "s".
 
 #### Capitalization
 Symbols are case-sensitive, names are not.
