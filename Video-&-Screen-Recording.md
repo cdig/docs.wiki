@@ -1,3 +1,18 @@
+# Local Audio
+
+When we're recording a group zoom call, for the folks on Mac computers, here's what you need to do to record your audio locally:
+1. Open Quicktime Player
+1. Go to File > New Audio Recording
+1. In the new window that appears, you'll see a little red dot "record" button. Next to the button is a downward-pointing triangle. Click that.
+1. Make sure the right microphone input is selected. You can do some test recordings if needed to make sure it's correct. You can leave the quality on "High", that's good enough.
+1. To begin recording, click the red dot. It'll turn into a dark grey square "stop" button, and you'll see the time and file size counting up.
+1. When you're done recording, click the stop button. Your recording will turn into an "Untitled" player window.
+1. Go to File > Save...
+1. By default, it'll probably want to save to iCloud. Instead, please save the file to `Dropbox/Team/Ivan/Zoom Audio`. (If the "Where:" menu isn't letting you browse the file system, click the little downward-pointing arrow)
+1. Please name your file with your first name. So for me, it'd be `Ivan.mp4`
+
+
+
 # Settings
 
 ### Video
