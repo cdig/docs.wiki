@@ -298,3 +298,4 @@ The [Thoughtbot Playbook](https://playbook.thoughtbot.com) and [Valve Employee H
 * From a client: Allow students to pay for their own account, while still being part of a team
 * From a client: Allow sessions to be assigned to students
 * Make the learning history reset a soft-delete (which converts to a hard delete after, say, 30 days).  We've had a few cases where someone's learning history has been deleted by accident.
+* Here's an interesting pricing model for schools: https://support.piazza.com/support/solutions/articles/48001161300-paid-model-for-piazza-q-a
