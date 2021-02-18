@@ -82,14 +82,14 @@ To type an em dash, press `option-shift-minus`.
 <br>
 
 ## Bulleted Lists
-The below applies just as much to lists as multiple-choice questions, but the terminology is clearer if we talk about questions. Interpret accordingly.
 
-* If the question is a full sentence, end it with normal punctuation. If it's not a full sentence, don't add any punctuation at the end.
-* If the question is a full sentence, capitalize the first word in each answer.
+* If the lead-in statement is a full sentence, end it with a colon. If it's a fragment, don't add any punctuation at the end. If it is a question, as in a multiple choice scenario, end it with a question mark.
+* If the lead-in statement is a full sentence, capitalize the first word in each answer, since the bullet is its own independent statement. If the lead-in statement is a fragment, each bullet point should complete that fragment, and so would not be capitalized.
 * End each answer, even if it is a sentence fragment, with normal terminal sentence punctuation.
 * Very short answers (eg: `True`, `False`, `Valve 10`, `Open`) may omit the punctuation.
 
 <br>
+
 
 ## Abbreviations
 Abbreviations are always capitalized. For instance, NO and NC (normally-open and normally-closed). Note that we do not use periods between the letters, following Eaton Vickers' example. Remember, unless there is an exception, treat abbreviations as though they are the complete word they are standing in for.
