@@ -40,7 +40,7 @@ Objectives need to be written as measurable goals. To do this, use action verbs 
 
 Write objectives so that they could follow the unspoken phrase, "After completing this lesson, you should be able to..."
 
-Here's a handy [list of action verbs](https://www.clinton.edu/curriculumcommittee/listofmeasurableverbs.cxml). This is not a CDIG list, and there are a few words, like "discuss", that are less measurable than we'd ideally like.
+Here's a handy [list of action verbs](https://www.tst.edu/resources/Blooms_Taxonomy_of_Measurable_Verbs.pdf). This is not a CDIG list, and there are a few words, like "discuss", that are less measurable than we'd ideally like.
 
 #### True or False Questions
 * Capitalize "True" and "False". No terminal punctuation needed.
