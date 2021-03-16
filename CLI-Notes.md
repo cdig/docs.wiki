@@ -55,6 +55,13 @@ When asked, specify `us-east-1` as the region, and leave the output format blank
 
 # Terminal Errors & How To Grind Them
 
+### Error: Node Sass does not yet support your current environment: OS X 64-bit with Unsupported runtime (88)
+This error will often happen after installing a Mac OS update.
+
+Run `xcode-select --install` and confirm that you want to install the tools.
+
+When that finishes, a `cdig clean && cdig run` should work as expected.
+
 
 ### NODE_MODULE_VERSION
 
