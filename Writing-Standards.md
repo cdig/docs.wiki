@@ -254,4 +254,4 @@ The one exception is the degree symbol, which does not have a space between the 
 * [BIPM](https://www.bipm.org/en/publications/si-brochure/section5-1.html) — this is the official standards body that oversees the Metric system.
 * [Grammar Girl: Units of Measure](http://www.quickanddirtytips.com/education/grammar/units-of-measure)
 * [Wikipedia: SI Base Units](https://en.wikipedia.org/wiki/SI_base_unit)
-* [Wikipedia: SI Derived UNits](https://en.wikipedia.org/wiki/SI_derived_unit)
+* [Wikipedia: SI Derived Units](https://en.wikipedia.org/wiki/SI_derived_unit)
