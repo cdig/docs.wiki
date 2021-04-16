@@ -216,8 +216,8 @@ The rules for writing units are a bit brutal. Here's a quick table (please help 
 
 Name                      | Symbol            | System
 --------------------------|-------------------|-----------
-gallon                    | gal               | Imperial
-gallons per minute        | gpm               | Imperial
+gallon                    | gal               | US or Imperial
+gallons per minute        | gpm               | US or Imperial
 kilometers per hour       | km/h              | Metric
 liter                     | L                 | Metric
 liters per minute         | L/min             | Metric
@@ -230,6 +230,8 @@ pounds per square inch    | psi               | Imperial
 revolutions per minute    | rpm, RPM, r/min   | N/A
 Volts                     | V                 | SI (Metric)
 Volts (DC)                | DC 12 V           | SI (Metric)
+
+Beware of ambiguity between US gallons and UK gallons (also known as Imperial gallons). In many cases it doesn't matter which one we're referring to, since we mostly use relative or abstract quantities. But when dealing with math formulae (like the nomograph) the difference matters a lot.
 
 If you need to convert from psi to bar, use 14.504. Carl and Mark have agreed on this as our standard, instead of the traditional 14.7, after consulting with some other SMEs.
 
