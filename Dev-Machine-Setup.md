@@ -1,12 +1,10 @@
-## Catalina Note
-The default shell changed from bash to zsh. For now, we're going to stick with bash. You can change this in System Prefs > Users & Groups. Install the lastest bash via brew, then set the system bash to `/usr/local/bin/bash`
-
-
 <br>
 
 ## 1. Set Up Dotfiles and System Config
 
-1. First, install Homebrew: https://brew.sh
+1. Now that we're on Big Sur, the very first thing you need to do is switch which shell is being used. Run `chsh -s /bin/bash`, then close all Terminal windows and reboot. Then reopen Terminal, and verify that it says `bash` and not `zsh` in the title bar of your Terminal window.
+
+1. Next, install Homebrew: https://brew.sh
 
 1. Next, install all our [CLI tools](cli-notes)
 
