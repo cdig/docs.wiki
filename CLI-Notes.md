@@ -3,8 +3,8 @@
 * [Terminal Errors & How To Grind Them](#terminal-errors--how-to-grind-them)
 * [Ivan's Special CLI Commands](#ivans-special-cli-commands)
 
-## Catalina Note
-The default shell changed from bash to zsh. For now, we're going to stick with bash. You can change this in System Prefs > Users & Groups. Install the lastest bash via brew, then set the system bash to `/usr/local/bin/bash`
+## Catalina / Big Sur Note
+The default shell changed from bash to zsh. See the [[Dev Machine Setup]] guide for instructions on how to switch back to bash.
 
 <br>
 
