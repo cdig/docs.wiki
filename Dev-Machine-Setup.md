@@ -54,9 +54,16 @@ Also, if desired:
 * Illustrator
 * Photoshop
 * Indesign (If needed)
-* Animate 2018
+* Animate 2018 (or current, if on Catalina or later — but you'll need someone with 2018 to export your SVGs)
 
 Note: Animate 2018 will crash _constantly_ unless (after running it the first time) you open up System Preferences > Security > Privacy > Accessibility and allow Animate to control the computer.
+
+### BakeLines
+
+1. Download [this zip](https://s3.lunchboxsessions.com/static/github-lbs-wiki-dev-setup/BakeLines.jsfl.zip)
+1. Go to the Finder, and type `Command-Shift-L` to open the user Library.
+1. Unzip and move the BakeLines.jsfl file to `Application Support/Adobe/Flash CS5/<language>/Configuration/Commands`
+1. Restart Animate if it's currently running.
 
 ### From the Web
 
