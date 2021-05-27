@@ -24,6 +24,7 @@ Jump to [cd-module](https://github.com/cdig/cd-module/wiki)<br>
 * [SR&ED](Guide-to-SR&ED)
 
 ### Planning
+* [[Communities]]
 * [[Evolving Scoring]]
 * [[Examples of Great Content]]
 * [Game & Activity Ideas](Game-&-Activity-Ideas)
