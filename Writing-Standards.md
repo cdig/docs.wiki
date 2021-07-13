@@ -130,6 +130,7 @@ Words/phrases that are NOT hyphenated:
 * Pressure compensated / pressure compensating
 * Quick coupler
 * Subcircuit
+* Load control
 
 Words/phrases that ARE hyphenated:
 * Cross-port relief valve
@@ -144,6 +145,7 @@ Words/phrases that ARE hyphenated:
 * Pre-charge
 * Solenoid-controlled
 * Spring-loaded
+* Load-lowering, load-holding
 
 See also the list of [complex adjectives](#adjectives), which use hyphens in special ways.
 
