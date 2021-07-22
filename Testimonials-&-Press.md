@@ -72,6 +72,11 @@ I’m always looking for fresh and engaging ways to teach hydraulics. The intera
 
 # Press & Publications
 
+Fluid Power World, May 2021, Page 34-38, Cover Story
+• [Post](https://www.fluidpowerworld.com/load-sensing-gets-it-done-in-forestry/)
+/ [Issue](https://www.fluidpowerworld.com/april-2021-issue-load-sensing-gets-it-done-in-forestry/)
+/ [PDF](https://lunchboxsessions.s3.amazonaws.com/static/github-lbs-wiki-testimonials/2021-04-fluid-power-world.pdf)
+
 Fluid Power World, December 2019, Page 42-47, Cover Story
 • [Post](https://www.fluidpowerworld.com/hydraulics-innovations-in-concrete-pump-trucks/)
 / [Issue](https://www.fluidpowerworld.com/december-2019-issue-hydraulic-innovations-in-concrete-pump-trucks/)
