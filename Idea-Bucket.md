@@ -80,7 +80,7 @@ Like achievements, but perhaps physical, or coupled to a physical reward. Differ
 * AKA Badges / Achievements
 * Like how [Trihex](https://youtu.be/tTlW1-uuoas?t=19m20s) says it
 * Awarded for attendance (log in once a week), compliance (set up your profile), and academic accomplishment
-* Physical swag for top performers
+* Physical swag for top performers (nb: https://kotn.supply)
 * If we award certificates, we should give them something they can publish to their LinkedIn profile (Lynda.com has something like this — but they're owned by LinkedIn, so... yeah)
 
 
