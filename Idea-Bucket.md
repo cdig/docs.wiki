@@ -4,6 +4,17 @@
 <br>
 
 
+# Accessibility
+
+* We should, at a minimum, allow people to customize the semantic colors we use arbitrarily. For instance, they can pick their own colors for zero, low, and high pressure, the background color, and so forth. We can still blend between the colors they pick.
+  * Ideally, we'd find a way to differentiate without color, but this is harder.
+* https://axesslab.com/accessibility-according-to-pwd/
+  * https://news.ycombinator.com/item?id=14704064 has a few good details, too. Plus the excellent quote, "Accessibility is (almost), by definition, the stuff you do to make your product usable even though the time you are spending does not pass a typical cost-benefit test."
+
+
+<br>
+
+
 # Sales / Funnel
 
 
@@ -280,8 +291,6 @@ The [Thoughtbot Playbook](https://playbook.thoughtbot.com) and [Valve Employee H
 * Ivan: a page on the site that compares our offering to other similar online training programs (eg: ITZ, GPM Hydraulic)
   - Like this: https://gpmhydraulic.com/why-choose-us/
   - Specifically to help people who are comparison shopping
-* https://axesslab.com/accessibility-according-to-pwd/
-  * https://news.ycombinator.com/item?id=14704064 has a few good details, too. Plus the excellent quote, "Accessibility is (almost), by definition, the stuff you do to make your product usable even though the time you are spending does not pass a typical cost-benefit test."
 * Crystal: Buy google paid results so we can test keyword popularity, CTR, etc. We can use this info to help decide what terms to use when marketing organically.
 * Carl: [The Kirkpatrick Model](http://www.kirkpatrickpartners.com/Our-Philosophy/The-Kirkpatrick-Model) is the de facto standard way to assess training initiatives. Anything we can do to show (in our marketing, for instance) how LBS satisfies this model would be great. Ivan: Once we have user-generated content (smartphone photos, long answer, community discussion and Q&A, etc), it'll be possible to track how people take their activity on the LBS site and relate it to their job.
 * Ivan: Make videos that teach a concept, but include extra instruction for someone who would be following along with the video while running the animation. For example, after each concept is introduced, Carl can take a moment to say "Now, for those of you following along with your simulation, click this button here to switch the mode, and try to do what we just did. See how it's different?" Or, we can bring up a slide of special challenges and say "Pause the video here, try the challenges, and then press play to continue". We'd post these videos on our public youtube channel with a link to this simulation on the site, encouraging people to sign up for a membership. We'd also put them on the site as part of (free) content in that session.
