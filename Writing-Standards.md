@@ -27,6 +27,7 @@
   * [Slider](#slider)
   * [Switch](#switch)
 * [Tools](#tools)
+  * [Convert](#convert)
   * [Ease](#ease)
   * [Flow Arrows](#flow-arrows)
   * [Highlight](#highlight)
@@ -1809,6 +1810,11 @@ for name in ["field", "line", "arrow"]
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2022-03-02
+* Added the [Convert](#convert) tool for unit conversions.
 
 <br>
 
