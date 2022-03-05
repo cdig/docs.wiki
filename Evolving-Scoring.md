@@ -316,3 +316,11 @@ Excellent time-series datavis examples in this article.
 <br>
 
 Catalog of data vis types: https://datavizcatalogue.com/index.html
+
+<br>
+
+https://stackoverflow.blog/2022/03/03/stop-aggregating-away-the-signal-in-your-data/
+
+Found via: https://twitter.com/zanstrong/status/1499487433557098501
+
+Beautiful blog post and imagery about preserving the full fidelity of data and not reducing everything to an average.
