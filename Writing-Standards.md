@@ -228,12 +228,12 @@ meters per second         | m/s               | Metric
 pascal*                   | Pa                | Metric
 kilopascal*               | kPa               | Metric
 pound                     | lb                | Imperial
-pounds per square inch    | psi               | Imperial
+pounds per square inch*   | psi               | Imperial
 revolutions per minute    | rpm, RPM, r/min   | N/A
 Volts                     | V                 | SI (Metric)
 Volts (DC)                | DC 12 V           | SI (Metric)
 
-\* The zero reference, when needed, is written behind the unit in brackets. Examples: 37 Pa (abs) for absolute, 6 kPa (diff) for differential pressure. It is *not* noted by appending a or d to the unit.
+\* The zero reference, when needed, is written behind the unit in brackets. Examples: 10 psi (abs), 37 Pa (abs), 2 psi(diff), 6 kPa (diff). It is *not* noted by appending a or d to the unit.
 
 Beware of ambiguity between US gallons and UK gallons (also known as Imperial gallons). In many cases it doesn't matter which one we're referring to, since we mostly use relative or abstract quantities. But when dealing with math formulae (like the nomograph) the difference matters a lot.
 
