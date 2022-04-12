@@ -42,6 +42,7 @@ Min Voltage: #FFD800
 Medium Voltage: #7fd97f
 Max Voltage: #00DAFF
 Magnetic Field: #8D02FF
+Inert Voltage: hsl(184, 9%, 50%)
 ```
 
 #### OTHER COLORS
