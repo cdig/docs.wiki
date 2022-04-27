@@ -24,13 +24,13 @@ In Safari, download…
 * [Slack](https://slack.com) — Or you can just use the web client
 
 From the Mac App Store, install…
-* ColorSnapper 2
-* Divvy
-  * To transfer Divvy shortcuts, on another Mac open Safari and enter `divvy://export`
-* IA Writer (just the normal version, not the Pro or Legacy version)
-* Keka
-* Transmit 5 (We may need to buy a license, since we were previously using Transmit 4)
+* ColorSnapper 2 — I recommend Cmd-Opt-Ctrl-C as the shortcut
+* Divvy — to transfer Divvy shortcuts, on another Mac open Safari and enter `divvy://export`
+* IA Writer — just the normal version, not the Pro or Legacy version.
+* Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
+* Transmit 5
   * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
+* xScope — We might not own this yet, but if you want it we should buy it. It's useful.
 
 Install Creative Cloud, and then install apps as needed…
 * Illustrator
@@ -50,4 +50,4 @@ Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the 
 
 ### 4. Tokens
 
-If you are a new employee, you'll need API tokens for LBS and AWS. Ivan will help you get those set up.
+Ask Ivan for help setting up API tokens for LBS and AWS.
