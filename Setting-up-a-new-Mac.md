@@ -1,6 +1,6 @@
 This guide will walks through the custom setup process of a new Mac for CDIG artists and programmers.
 
-This guide should be followed by whoever will be using the Mac, since they need to select passwords and make decisions about how to personalize the Mac. When I say "you" or "your", I mean the person who will be the primary user of this Mac.
+This guide should be followed by whoever will be using the Mac, since they need to select passwords and make decisions about how to personalize the Mac. When it says "you" or "your", that means the person who will be the primary user of this Mac.
 
 ### 1. Initial configuration
 
@@ -46,7 +46,7 @@ Note: Animate might crash a lot unless (after running it the first time) you ope
 
 ### 3. Dotfiles
 
-Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the instructions. You will probably want me (Ivan) to be around to help out with this part in case something goes wrong.
+Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the instructions. You will probably want Ivan to be around to help out with this part in case something goes wrong.
 
 ### 4. Tokens
 
