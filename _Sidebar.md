@@ -21,7 +21,7 @@ Jump to [Hyperzine](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide)<br>
 ### Misc
 * [[CLI Notes]]
 * [[Class Codes]]
-* [[Dev Machine Setup]]
+* [[Setting up a new Mac]]
 * [SR&ED](Guide-to-SR&ED)
 
 ### Planning
