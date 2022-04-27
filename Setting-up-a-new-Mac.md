@@ -30,6 +30,7 @@ From the Mac App Store, install…
 * Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
 * Transmit 5
   * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
+* Wipr — A good adblocker for Safari.
 * xScope — We might not own this yet, but if you want it we should buy it. It's useful.
 
 Install Creative Cloud, and then install apps as needed…
