@@ -10,7 +10,7 @@ When the configuration is done and you're at the desktop, open the Mac App Store
 
 ### 2. Apps
 
-In Safari, download
+In Safari, download…
 * [Atom](https://atom.io)
   * After installing, be sure to select Atom > Install Shell Commands.
 * [Chrome](https://www.google.com/chrome/)
