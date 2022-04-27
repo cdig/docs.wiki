@@ -1,0 +1,53 @@
+This guide will walks through the custom setup process of a new Mac for CDIG artists and programmers.
+
+This guide should be followed by whoever will be using the Mac, since they need to select passwords and make decisions about how to personalize the Mac. When I say "you" or "your", I mean the person who will be the primary user of this Mac.
+
+### 1. Initial configuration
+
+When you first boot the Mac, it will take you through some initial configuration. Create or log in to an Apple ID account using your company email address.
+
+When the configuration is done and you're at the desktop, open the Mac App Store, and log in using the shared company Apple ID (ask someone what this is if you don't know it).
+
+### 2. Apps
+
+In Safari, download
+* [Atom](https://atom.io)
+  * After installing, be sure to select Atom > Install Shell Commands.
+* [Chrome](https://www.google.com/chrome/)
+* Dropbox
+  * You can download the official client, or you could get [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk in the official client. Just don't install both.
+* [Hyper](https://hyper.is)
+* Hyperzine
+  * Download the latest `Hyperzine-darwin-arm64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
+  * Consult the [Hyperzine Guide](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide).
+* [ImageOptim](https://imageoptim.com)
+* [Slack](https://slack.com) — Or you can just use the web client
+
+From the Mac App Store, install…
+* ColorSnapper 2
+* Divvy
+  * Transfer Divvy shortcuts from another Mac: `divvy://export`
+* IA Writer (Just the normal version, not the Pro or Legacy version)
+* Keka
+* Transmit 5 (We may need to buy a license, since we were previously using Transmit 4)
+  * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
+
+Install Creative Cloud, and then install apps as needed…
+* Illustrator
+* Photoshop
+* Indesign
+* Animate
+  1. For BakeLines, download [this zip](https://s3.lunchboxsessions.com/static/github-lbs-wiki-dev-setup/BakeLines.jsfl.zip)
+  1. Go to the Finder, and type `Command-Shift-L` to open the user Library.
+  1. Unzip and move the BakeLines.jsfl file to `~/Library/Application Support/Adobe/Flash CS5/<language>/Configuration/Commands`
+  1. Restart Animate for the changes to take effect.
+
+Note: Animate might crash a lot unless (after running it the first time) you open up System Preferences > Security > Privacy > Accessibility and allow Animate to control the computer.
+
+### 3. Dotfiles
+
+Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the instructions. You will probably want me (Ivan) to be around to help out with this part in case something goes wrong.
+
+### 4. Tokens
+
+If you are a new employee, you'll need API tokens for LBS and AWS. Ivan will help you get those set up.
