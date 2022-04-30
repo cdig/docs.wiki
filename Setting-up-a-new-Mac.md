@@ -22,7 +22,8 @@ In Safari, download…
   * You can download the official client, or you could get [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk in the official client. Just don't install both.
 * [Hyper](https://hyper.is)
 * Hyperzine
-  * Download the latest `Hyperzine-darwin-arm64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
+  * If you're on an Apple Silicon Mac, download the latest `Hyperzine-darwin-arm64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
+  * If you're on an Intel Mac, download the latest `Hyperzine-darwin-x64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
   * Consult the [Hyperzine Guide](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide).
 * [ImageOptim](https://imageoptim.com)
 * [Slack](https://slack.com)
