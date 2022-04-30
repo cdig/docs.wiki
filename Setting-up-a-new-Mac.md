@@ -12,7 +12,7 @@ When the configuration is done and you're at the desktop, open the Mac App Store
 
 In Safari, download…
 * [Atom](https://atom.io)
-  * After installing, be sure to select Atom > Install Shell Commands.
+  * After installing, open Atom and from the Atom menu choose Install Shell Commands.
 * [Chrome](https://www.google.com/chrome/)
 * [ColorSnapper 2](https://colorsnapper.com)
   * We need to buy a license for each computer
