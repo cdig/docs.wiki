@@ -14,6 +14,10 @@ In Safari, download…
 * [Atom](https://atom.io)
   * After installing, be sure to select Atom > Install Shell Commands.
 * [Chrome](https://www.google.com/chrome/)
+* [ColorSnapper 2](https://colorsnapper.com)
+  * We need to buy a license for each computer
+  * In order for ColorSnapper to work properly it needs to be given the "Screen Recording" permission. You can do this in: System Preferences → Security & Privacy → Screen Recording
+  * I recommend Cmd-Opt-Ctrl-C as the shortcut
 * Dropbox
   * You can download the official client, or you could get [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk in the official client. Just don't install both.
 * [Hyper](https://hyper.is)
@@ -21,17 +25,17 @@ In Safari, download…
   * Download the latest `Hyperzine-darwin-arm64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
   * Consult the [Hyperzine Guide](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide).
 * [ImageOptim](https://imageoptim.com)
-* [Slack](https://slack.com) — Or you can just use the web client
+* [Slack](https://slack.com)
+  * Or you can just use the web client
 
 From the Mac App Store, install…
-* ColorSnapper 2 — I recommend Cmd-Opt-Ctrl-C as the shortcut
 * Divvy — to transfer Divvy shortcuts, on another Mac open Safari and enter `divvy://export`
 * IA Writer — just the normal version, not the Pro or Legacy version.
 * Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
 * Transmit 5
   * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
 * Wipr — A good adblocker for Safari.
-* xScope — We might not own this yet, but if you want it we should buy it. It's useful.
+* xScope — We might not own this yet, but if you want it we should buy it. It's _occasionally_ a life saver.
 
 Install Creative Cloud, and then install apps as needed…
 * Illustrator
