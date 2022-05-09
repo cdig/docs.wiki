@@ -313,3 +313,4 @@ The [Thoughtbot Playbook](https://playbook.thoughtbot.com) and [Valve Employee H
 * Some sort of notification for a manager when a learner completes a session. Could probably configure this to send the manager an email with a daily summary.
 * We should make a press kit. It doesn't need to be fancy, just some logos and screenshots that people can use in articles about us. See the [Monodraw](https://monodraw.helftone.com) one for instance.
 * On the explore page add a control to toggle topics on and off for CDIG users. To make it easier to hide topics that we don't want to see temporarily.
+* Please add some sort of version date or marker in the settings pane for Live Schematics. (Pulling the version number from the artifact would be perfect). Something that we can look at and say, "Version 15 is the latest - is that what you are seeing?" to clear up confusion over older cached versions.
