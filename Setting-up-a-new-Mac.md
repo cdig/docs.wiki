@@ -2,6 +2,8 @@ This guide will walks through the custom setup process of a new Mac for CDIG art
 
 This guide should be followed by whoever will be using the Mac, since they need to select passwords and make decisions about how to personalize the Mac. When it says "you" or "your", that means the person who will be the primary user of this Mac.
 
+Note that this guide is still a work-in-progress. There might be some hiccups. Please share any issues you encounter with Ivan, so he can revise the guide.
+
 ### 1. Initial configuration
 
 When you first boot the Mac, it will take you through some initial configuration. Create or log in to an Apple ID account using your company email address.
