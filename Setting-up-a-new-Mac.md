@@ -8,7 +8,7 @@ When you first boot the Mac, it will take you through some initial configuration
 
 When the configuration is done and you're at the desktop, open the Mac App Store, and log in using the shared company Apple ID (ask someone what this is if you don't know it).
 
-### 2. Apps
+### 2. Apps (etc)
 
 In Safari, download…
 * [Atom](https://atom.io)
@@ -26,6 +26,8 @@ In Safari, download…
   * If you're on an Intel Mac, download the latest `Hyperzine-darwin-x64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
   * Consult the [Hyperzine Guide](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide).
 * [ImageOptim](https://imageoptim.com)
+* [Inconsolata](https://www.levien.com/type/myfonts/Inconsolata.otf)
+  * Then just double click the file and click "Install Font"
 * [Slack](https://slack.com)
   * Or you can just use the web client
 
