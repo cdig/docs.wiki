@@ -1,6 +1,6 @@
 # Summary
 * Take screenshot using the LBS Screenshot tool
-* Pick the balance between the acceptable quality and low file size. (ideally < 20kB)
+* Pick the best balance between acceptable image quality and low file size. (ideally < 20kB)
 * Crunch it with Image Optim (Lossy MInification OFF)
 * Upload via Transmit to short-lived>screenshot> whatever-the-specifics-are.
 
