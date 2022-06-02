@@ -1,5 +1,12 @@
 <br>
 
+
+---
+> NOTE
+> This guide is several years out of date. Please continue to follow it as best you can. This guide will be revised once we transition away from cd-module to the new translation-aware Lesson editor.
+---
+
+
 # We Have Standards
 
 ### Connection Speed: The Most Important Consideration
