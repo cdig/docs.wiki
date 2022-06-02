@@ -17,6 +17,7 @@ Jump to [Hyperzine](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide)<br>
 * [[Asset Optimization]]
 * [[Content Lifecycle]]
 * [[Session Icons]]
+* [[Screenshots]]
 
 ### Misc
 * [[CLI Notes]]
