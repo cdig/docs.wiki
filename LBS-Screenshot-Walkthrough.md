@@ -4,7 +4,7 @@ This guide will help you remember all the steps involved in creating a screensho
 * Take a screenshot using the `Take LBS Screenshot` Shortcut
 * Pick the best balance between acceptable image quality and low file size — ideally < 20kB
 * Crunch it with ImageOptim (Lossy compression OFF)
-* Upload via Transmit to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > simulation > [name].png`
+* Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > simulation > [name].png`
 
 <br>
 
