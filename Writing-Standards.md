@@ -255,6 +255,7 @@ There should be a space between a value and its unit. Examples: `10 Ω`, `DC 6 V
 The one exception is the degree symbol, which does not have a space between the value and the symbol. Examples: `10°`, `22°C`
 
 #### References
+Note to Ivan — you should review [this file](https://frinklang.org/frinkdata/units.txt) from Frink and consider building something like it. You can reach out to Alan via FoC if need be.
 * [BIPM](https://www.bipm.org/en/publications/si-brochure/section5-1.html) — this is the official standards body that oversees the Metric system.
 * [Grammar Girl: Units of Measure](http://www.quickanddirtytips.com/education/grammar/units-of-measure)
 * [Wikipedia: SI Base Units](https://en.wikipedia.org/wiki/SI_base_unit)
