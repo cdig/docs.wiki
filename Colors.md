@@ -41,9 +41,11 @@ Ground Voltage: #000
 Min Voltage: #FFD800
 Medium Voltage: #7fd97f
 Max Voltage: #00DAFF
-Magnetic Field: #8D02FF
+Magnetic Field: #8D02FF # See note below
 Inert Voltage: hsl(184, 9%, 50%)
 ```
+
+Note about Magnetic Field color: This color is incorrectly specified in SVGA and cd-module, and has been for at least 5 years. Transitioning now (mid 2022) would be onerous. However, when we do the next redesign of the Live Schematic semantic colors (likely to happen as we adopt a new generation of tools in 2023), we should consider the color listed here as the current Magnetic color, not the one used by SVGA and cd-module.
 
 #### OTHER COLORS
 ```
