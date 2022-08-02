@@ -45,7 +45,7 @@ Magnetic Field: #8D02FF # See note below
 Inert Voltage: hsl(184, 9%, 50%)
 ```
 
-Note about Magnetic Field color: This color is incorrectly specified in SVGA and cd-module, and has been for at least 5 years. Transitioning now (mid 2022) would be onerous. However, when we do the next redesign of the Live Schematic semantic colors (likely to happen as we adopt a new generation of tools in 2023), we should consider the color listed here as the current Magnetic color, not the one used by SVGA and cd-module.
+Note about Magnetic Field color: This color is incorrectly specified as `#8D029B` in SVGA and cd-module, and has been for at least 5 years. Correcting this mistake now (mid 2022) would be onerous, due to the number of places where the incorrect color is used. However, when we do the next redesign of the Live Schematic semantic colors (likely to happen as we adopt a new generation of tools in 2023), we should consider the color listed here (`#8D02FF`) as the "current" Magnetic color, not the one used by SVGA and cd-module.
 
 #### OTHER COLORS
 ```
