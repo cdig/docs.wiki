@@ -4,6 +4,9 @@ _See also [Robyn's class-specific testimonials, including some LBS ones](https:/
 
 Any testimonials on this page, we have secured the freedom to use in marketing (etc).
 
+### Ty W., Student, Aug 2022
+Really enjoying LunchBox Sessions. As a TAFE student studying to be a plant mechanic, this is just what I need. It breaks things down into the simplest forms and actually correlates it with real world examples. I will be recommending this to anyone wanting to find quality information on hydraulics.
+
 ### Bill Martin, Instructor, Hennepin Technical College, Apr 2020
 With your fantastic materials I can now successfully teach the principles of load sense hydraulics in two hours where it used to take six. The students get it!
 
