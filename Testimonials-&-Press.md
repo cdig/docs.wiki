@@ -4,6 +4,9 @@ _See also [Robyn's class-specific testimonials, including some LBS ones](https:/
 
 Any testimonials on this page, we have secured the freedom to use in marketing (etc).
 
+### Chad R., Senior Design Supervisor, Aerials, Sept 2022
+I've really enjoyed LunchBox Sessions with all the animations and reactive examples. Hard-to-understand things are made understandable. The Ten Step Troubleshooting Process is printed and posted at my desk. We troubleshoot a lot, and try to adhere to this process. I haven't gotten through all the lessons yet, but even if I did I love to go back and review items again. Also when real issues come up in the shop I like to review those lessons as well.
+
 ### Ty W., Student, Aug 2022
 Really enjoying LunchBox Sessions. As a TAFE student studying to be a plant mechanic, this is just what I need. It breaks things down into the simplest forms and actually correlates it with real world examples. I will be recommending this to anyone wanting to find quality information on hydraulics.
 
