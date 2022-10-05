@@ -3,9 +3,6 @@
 * [Terminal Errors & How To Grind Them](#terminal-errors--how-to-grind-them)
 * [Ivan's Special CLI Commands](#ivans-special-cli-commands)
 
-## Catalina / Big Sur Note
-The default shell changed from bash to zsh. See the [[Dev Machine Setup]] guide for instructions on how to switch back to bash.
-
 <br>
 
 # CDIG Tool Upgrade Guide
