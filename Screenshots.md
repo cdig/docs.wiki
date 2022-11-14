@@ -38,6 +38,7 @@ _Wherein our heroes go on a magical journey to take a screenshot and use special
     * Aim for a small, uniform amount of padding around all sides.
     * Don't worry about the aspect ratio — the Shortcut will automatically expand the image to be the right shape.
     * Screenshot will be captured about ⅓ second after you release the mouse.
+    * If you can leave the colour key out, do it. If it's placed in a way that makes it impossible to exclude while dragging out the screenshot crop, include the entire key. (Don't bisect it; all in, or all out.)
 
 1. The Shortcut will ask you for a background color.
     * It autofills with the default grey of the background slider. If you haven't changed the slider position, this is correct.
