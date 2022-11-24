@@ -1,5 +1,11 @@
 *Let's capture some other content from elsewhere on the web that does a "module"-like thing better than we do.*
 
+### Doing-centric explanatory mediums
+
+https://andymatuschak.org/doing-centric/
+
+This article isn't a great example itself, but it's a discussion of (including links to) some great examples.
+
 ### Gears
 
 https://ciechanow.ski/gears/ (https://news.ycombinator.com/item?id=22310813)
