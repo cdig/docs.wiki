@@ -34,7 +34,6 @@ In Safari, download…
 
 From the Mac App Store, install…
 * Divvy — to transfer Divvy shortcuts, on another Mac open Safari and enter `divvy://export`
-* IA Writer — just the normal version, not the Pro or Legacy version.
 * Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
 * Transmit 5
   * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Settings > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
