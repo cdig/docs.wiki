@@ -15,15 +15,16 @@ When the configuration is done and you're at the desktop, open the Mac App Store
 ### 2. Apps (etc)
 
 In Safari, download…
-* [Atom](https://atom.io)
-  * After installing, open Atom and from the `Atom` menu choose `Install Shell Commands`.
+* [Nova](https://nova.app), or your preferred text editor
+  * After installing, open Nova, go to Settings > Tools, and install the Command Line Tool
+  * Ask Lenore to buy a license for your computer
 * [Chrome](https://www.google.com/chrome/)
 * [ColorSnapper 2](https://colorsnapper.com)
   * We need to buy a license for each computer
-  * In order for ColorSnapper to work properly it needs to be given the "Screen Recording" permission. You can do this in: System Preferences → Security & Privacy → Screen Recording
+  * In order for ColorSnapper to work properly it needs to be given the "Screen Recording" permission. You can do this in: System Settings → Privacy & Security → Screen Recording
   * I recommend Cmd-Opt-Ctrl-C as the shortcut
 * Dropbox
-  * You can download the official client, or you could get [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk in the official client. Just don't install both.
+  * Use [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk that comes with the official client.
 * [Hyper](https://hyper.is)
 * Hyperzine
   * If you're on an Apple Silicon Mac, download the latest `Hyperzine-darwin-arm64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
@@ -40,26 +41,21 @@ From the Mac App Store, install…
 * IA Writer — just the normal version, not the Pro or Legacy version.
 * Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
 * Transmit 5
-  * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Preferences > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
+  * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Settings > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
+  * You will need to get Ivan's help setting up AWS keys so that you can access our S3 buckets.
 * Wipr — A good adblocker for Safari.
-* xScope — We might not own this yet, but if you want it we should buy it. It's _occasionally_ a life saver.
 
 Install Creative Cloud, and then install apps as needed…
 * Illustrator
 * Photoshop
-* Indesign
 * Animate
   1. For BakeLines, download [this zip](https://s3.lunchboxsessions.com/static/github-lbs-wiki-dev-setup/BakeLines.jsfl.zip)
   1. Go to the Finder, and type `Command-Shift-L` to open the user Library.
   1. Unzip and move the BakeLines.jsfl file to `~/Library/Application Support/Adobe/Flash CS5/<language>/Configuration/Commands`
   1. Restart Animate for the changes to take effect.
 
-Note: Animate might crash a lot unless (after running it the first time) you open up System Preferences > Security > Privacy > Accessibility and allow Animate to control the computer.
+Note: Animate might crash a lot unless (after running it the first time) you open up System Settings > Privacy & Security > Accessibility and allow Animate to control the computer.
 
 ### 3. Dotfiles
 
 Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the instructions. You will probably want Ivan to be around to help out with this part in case something goes wrong.
-
-### 4. Tokens
-
-Ask Ivan for help setting up API tokens for LBS and AWS.
