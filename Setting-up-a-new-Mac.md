@@ -6,6 +6,8 @@ Note that this guide is still a work-in-progress. There might be some hiccups. P
 
 ### 1. Initial configuration
 
+**Please set up each new Mac from scratch. Do not use Migration Assistant. This is especially important as we move from Intel to Apple Silicon, as lots of the low-level developer tools need to be set up differently on the new architecture.**
+
 When you first boot the Mac, it will take you through some initial configuration. Create or log in to an Apple ID account using your company email address.
 
 When the configuration is done and you're at the desktop, open the Mac App Store, and log in using the shared company Apple ID (ask someone what this is if you don't know it).
