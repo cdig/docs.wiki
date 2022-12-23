@@ -15,14 +15,7 @@ When the configuration is done and you're at the desktop, open the Mac App Store
 ### 2. Apps (etc)
 
 In Safari, download…
-* [Nova](https://nova.app), or your preferred text editor
-  * After installing, open Nova, go to Settings > Tools, and install the Command Line Tool
-  * Ask Lenore to buy a license for your computer
 * [Chrome](https://www.google.com/chrome/)
-* [ColorSnapper 2](https://colorsnapper.com)
-  * We need to buy a license for each computer
-  * In order for ColorSnapper to work properly it needs to be given the "Screen Recording" permission. You can do this in: System Settings → Privacy & Security → Screen Recording
-  * I recommend Cmd-Opt-Ctrl-C as the shortcut
 * Dropbox
   * Use [Maestral](https://maestral.app) since it's more performant and doesn't have all the junk that comes with the official client.
 * [Hyper](https://hyper.is)
@@ -33,6 +26,9 @@ In Safari, download…
 * [ImageOptim](https://imageoptim.com)
 * [Inconsolata](https://www.levien.com/type/myfonts/Inconsolata.otf)
   * Then just double click the file and click "Install Font"
+* [Nova](https://nova.app), or your preferred text editor
+  * After installing, open Nova, go to Settings > Tools, and install the Command Line Tool
+  * Ask Lenore to buy a license for your computer
 * [Slack](https://slack.com)
   * Or you can just use the web client
 
