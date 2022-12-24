@@ -37,7 +37,6 @@ From the Mac App Store, install…
 * Keka — a very performant and flexible tool for unzipping, better than the built-in one, and it has a cute icon.
 * Transmit 5
   * To set Transmit up for S3, you'll need to add a rule for CSS. From the menu bar select Transmit > Settings > Cloud, and add a rule named `css` with a header with Name `Content-Type` and Value `text/css`.
-  * You will need to get Ivan's help setting up AWS keys so that you can access our S3 buckets.
 * Wipr — A good adblocker for Safari.
 
 Install Creative Cloud, and then install apps as needed…
@@ -54,3 +53,7 @@ Note: Animate might crash a lot unless (after running it the first time) you ope
 ### 3. Dotfiles
 
 Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the instructions. You will probably want Ivan to be around to help out with this part in case something goes wrong.
+
+### 4. Tokens
+
+After installing both Transmit and the dotfiles, get Ivan to help you set up an LBS API token and AWS access key. You don't need these right away, but you will need them before you can deploy your work to LBS.
