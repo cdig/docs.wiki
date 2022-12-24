@@ -57,3 +57,5 @@ Go to the [CDIG Dotfiles repo](https://github.com/cdig/dotfiles) and follow the 
 ### 4. Tokens
 
 After installing both Transmit and the dotfiles, get Ivan to help you set up an LBS API token and AWS access key. You don't need these right away, but you will need them before you can deploy your work to LBS.
+
+Note to Ivan — the command to run so that the cdig tool can push to S3 is `aws configure`
