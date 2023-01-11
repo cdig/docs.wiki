@@ -1,5 +1,9 @@
 *Let's capture some other content from elsewhere on the web that does a "module"-like thing better than we do.*
 
+### Some electronics textbooks
+* https://www.allaboutcircuits.com/textbook/
+* https://ultimateelectronicsbook.com
+
 ### Doing-centric explanatory mediums
 
 https://andymatuschak.org/doing-centric/
