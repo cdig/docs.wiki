@@ -251,7 +251,7 @@ When placed at the start of a sentence, you may capitalize the first letter of t
 The one case where it's acceptable to adjust the capitalization of symbols is when writing in ALL CAPS, such as on a schematic.
 
 #### Space
-There should be a space between a value and its unit. Examples: `10 Ω`, `DC 6 V`, `22 ºF`, `10 ºCelsius`
+There should be a space between a value and its unit. Examples: `10 Ω`, `DC 6 V`, `22 ºF`, `10 ºC`
 
 The one known exception is the degree symbol when talking about an angle, which does not have a space: `5º`
 
