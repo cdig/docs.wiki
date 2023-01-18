@@ -96,7 +96,7 @@ _In which our image reaches the end of its epic journey._
 
 1. Verify that it's showing up on LBS.
     * If this is a new screenshot, it should appear immediately on your next reload.
-    * If this is replacing an existing screenshot, it will appear within the next 10 minutes. You might need to clear your browser cache.
+    * If this is replacing an existing screenshot, it will appear within the next 10 minutes. You might need to clear your browser cache. (Unlike some other images, this does NOT get a versioned name. You must stick to the exact name of the slug or it will break.)
 
 1. Schedule the material for publishing, or publish immediately, if appropriate.
     * For materials that will live in the public-facing part of LBS, try to spread out when they are published so that they're typically about 1 week apart.
