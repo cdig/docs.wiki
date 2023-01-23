@@ -25,7 +25,7 @@ If you solve a writing problem not covered here, add it to this page to help the
 * [Abbreviations](#abbreviations)
 * [Adjectives](#adjectives)
 * [Hyphenation](#hyphenation)
-* [Spellings & Diction](#spellings--diction)
+* [Spellings & Word Choice](#spellings--word-choice)
 * [One Word or Two?](#one-word-or-two)
 * [Numbers](#numbers)
 * [Mathematical Symbols](#mathematical-symbols)
@@ -160,7 +160,7 @@ Capitalize words at the beginning of a sentence, unless those words are specific
 
 <br>
 
-## Spellings & Diction
+## Spellings & Word Choice
 For most things, we use the American spelling. Let the following lists guide you through the words and spellings to adopt or avoid.
 
 #### Spellings/Words We Use
@@ -177,6 +177,12 @@ For most things, we use the American spelling. Let the following lists guide you
 * Inflamable
 * Irregardless
 * LED's (unless it is possessive, not plural)
+
+#### Circuit vs System
+These two words tend to be used interchangeably. To avoid confusion, we have adopted the following house style:
+* When talking about Hydraulics, we call them **systems**
+* When talking about Electrical, we call them **circuits**
+
 <br>
 
 ## One Word or Two?
