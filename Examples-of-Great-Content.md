@@ -1,5 +1,8 @@
 *Let's capture some other content from elsewhere on the web that does a "module"-like thing better than we do.*
 
+### Stable Attribution
+* https://www.stableattribution.com
+
 ### Some electronics textbooks
 * https://www.allaboutcircuits.com/textbook/
 * https://ultimateelectronicsbook.com
