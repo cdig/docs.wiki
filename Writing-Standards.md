@@ -239,6 +239,7 @@ pounds per square inch*   | psi               | Imperial
 revolutions per minute    | rpm, RPM, r/min   | N/A
 Volts                     | V                 | SI (Metric)
 Volts (DC)                | DC 12 V           | SI (Metric)
+Hertz                     | Hz                | SI (Metric)
 
 \* The zero reference, when needed, is written behind the unit in brackets. Examples: 10 psi (abs), 37 Pa (abs), 2 psi(diff), 6 kPa (diff). It is *not* noted by appending a or d to the unit.
 
