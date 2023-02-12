@@ -216,7 +216,7 @@ For easy copy-pasting. You can also find most of these symbols using the macOS c
 * Exponentiation: use `x<sup>2</sup>` to get x<sup>2</sup>
 * Plus-minus: `±` (`Option-Shift-=`)
 * Degree: `°` (`Option-Shift-8`)
-* Omega / Ohm: `Ω` (`Option-Z`)
+* Omega / Ohm: `Ω` (`Option-z`)
 
 <br>
 
