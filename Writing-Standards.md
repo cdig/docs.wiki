@@ -172,11 +172,13 @@ For most things, we use the American spelling. Let the following lists guide you
 * Color
 * Gauge
 * LEDs (plural)
+* Incompressible
 
 #### Spellings/Words We Don't Use
 * Inflamable
 * Irregardless
 * LED's (unless it is possessive, not plural)
+* Uncompressible
 
 #### Circuit vs System
 These two words tend to be used interchangeably. To avoid confusion, we have adopted the following house style:
