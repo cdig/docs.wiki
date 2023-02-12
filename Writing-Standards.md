@@ -28,7 +28,7 @@ If you solve a writing problem not covered here, add it to this page to help the
 * [Spellings & Word Choice](#spellings--word-choice)
 * [One Word or Two?](#one-word-or-two)
 * [Numbers](#numbers)
-* [Mathematical Symbols](#mathematical-symbols)
+* [Mathematical & Special Symbols](#mathematical--special-symbols)
 * [Units of Measurement](#units-of-measurement)
 
 <br>
@@ -207,7 +207,7 @@ Be sure to code space-separated numbers to avoid line breaks. The recommended pa
 
 <br>
 
-## Mathematical Symbols
+## Mathematical & Special Symbols
 For easy copy-pasting. You can also find most of these symbols using the macOS character picker `Command-Control-Space`
 
 * Multiplication: `×`
@@ -215,7 +215,8 @@ For easy copy-pasting. You can also find most of these symbols using the macOS c
 * Root: `√` (`Option-v`)
 * Exponentiation: use `x<sup>2</sup>` to get x<sup>2</sup>
 * Plus-minus: `±` (`Option-Shift-=`)
-* Degrees: `°` (`Option-Shift-8`)
+* Degree: `°` (`Option-Shift-8`)
+* Omega / Ohm: `Ω` (`Option-Z`)
 
 <br>
 
