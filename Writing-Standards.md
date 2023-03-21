@@ -219,6 +219,7 @@ For easy copy-pasting. You can also find most of these symbols using the macOS c
 * Plus-minus: `±` (`Option-Shift-=`)
 * Degree: `°` (`Option-Shift-8`)
 * Omega / Ohm: `Ω` (`Option-z`)
+* Diameter (slashed "O", or monophthongl closed midfront rounded vowel for the precise): `ø`, `Ø` (`Option-o or Option-Shift-O for uppercase`)
 
 <br>
 
