@@ -4,6 +4,9 @@ _See also [Robyn's class-specific testimonials, including some LBS ones](https:/
 
 Any testimonials on this page, we have secured the freedom to use in marketing (etc).
 
+### W. Scott Arnold, M.D., April 2023
+I am a physician who recently bought a compact track loader. The owner’s manual and shop manual left much to be desired to fully understand the machine. I became obsessed ,and your lessons gave me enough basic  understanding of hydraulics to interpret the manuals and even write a review for other users. Now I need to get you to make similar interactive content for the centrifugal pump systems we use in cardiac surgery! Thanks for the wonderful teaching.
+
 ### Chad R., Senior Design Supervisor, Aerials, Sept 2022
 I've really enjoyed LunchBox Sessions with all the animations and reactive examples. Hard-to-understand things are made understandable. The Ten Step Troubleshooting Process is printed and posted at my desk. We troubleshoot a lot, and try to adhere to this process. I haven't gotten through all the lessons yet, but even if I did I love to go back and review items again. Also when real issues come up in the shop I like to review those lessons as well.
 
