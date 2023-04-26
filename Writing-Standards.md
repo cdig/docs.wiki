@@ -131,6 +131,7 @@ Words/phrases that are NOT hyphenated:
 * Quick coupler
 * Subcircuit
 * Load control
+* counterclockwise
 
 Words/phrases that ARE hyphenated:
 * Cross-port relief valve
