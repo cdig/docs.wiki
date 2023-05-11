@@ -68,7 +68,7 @@ for DIR in ./*; do cd "$DIR" && pwd && YOUR_COMMANDS_HERE && cd ..; done;
 
 Example — redeploy all v4-1 projects in the current folder:
 ```bash
-for DIR in ./*; do cd "$DIR" && pwd && cdig deploy && cdig clean && cd ..; done;
+for DIR in ./*; do cd "$DIR" && pwd && cdig deploy -p && cdig clean && cd ..; done;
 ```
 
 Point away from face.
