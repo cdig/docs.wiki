@@ -24,6 +24,7 @@ In Safari, download…
   * If you're on an Intel Mac, download the latest `Hyperzine-darwin-x64-x.y.z.zip` from [the repo](https://github.com/cdig/hyperzine/releases).
   * Consult the [Hyperzine Guide](https://github.com/cdig/hyperzine/wiki/Hyperzine-Guide).
 * [ImageOptim](https://imageoptim.com)
+  * Note that as of June 2023, there's a [new beta of 1.9.0 available](https://imageoptim.com/changelog.html), adding Apple Silicon support. It's not notarized, so you'll need to open it, dismiss the warning, then right-click open it (again), then click "open".
 * [Inconsolata](https://www.levien.com/type/myfonts/Inconsolata.otf)
   * Then just double click the file and click "Install Font"
 * [Nova](https://nova.app), or your preferred text editor
