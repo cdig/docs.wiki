@@ -1,16 +1,10 @@
-### Quick Recap
-* For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut. For Lessons (etc), make your own screenshot by hand.
+### Quick Tips
+* Ivan will do all Video screenshots, because they're tricky.
+* For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut.
+* For Lessons, Puzzles, etc, make your own screenshot by hand.
 * When optimizing, pick the smallest (least kB) image that doesn't look bad — ideally 20kB or less.
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
-
-<br>
-
-## Quiz
-Screenshots are automatic! Take a nap.
-
-## Video
-Ivan does these, because they're tricky.
 
 ## Simulation
 
