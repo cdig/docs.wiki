@@ -1,16 +1,10 @@
 This guide will help you remember all the steps involved in creating a screenshot thumbnail image for LBS materials.
 
 # Quick Summary
-* Take a screenshot using the `Take LBS Screenshot` Shortcut
+* For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut. For Lessons (etc), make your own screenshot by hand.
 * Pick the best balance between acceptable image quality and low file size — ideally < 20kB
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > simulation > [name].png`
-
-<br>
-
-# Good To Know
-* You must use Safari for this
-* For the time being, you should do screenshots for simulations, and Ivan will handle screenshots for other material types
 
 <br>
 
