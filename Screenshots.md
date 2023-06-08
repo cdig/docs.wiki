@@ -1,14 +1,10 @@
-This guide will help you remember all the steps involved in creating a screenshot thumbnail image for LBS materials.
-
-# Quick Summary
+### Quick Recap
 * For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut. For Lessons (etc), make your own screenshot by hand.
 * When optimizing, pick the smallest (least kB) image that doesn't look bad — ideally 20kB or less.
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
 
 <br>
-
-# Walkthroughs
 
 ## Quiz
 Screenshots are automatic! Take a nap.
@@ -71,6 +67,8 @@ Ivan does these, because they're tricky.
 
 1. Open your terminal (eg: Hyper) and type `cdig screenshot `, then drag the PNG you saved into the terminal. Run the command. It should produce a bunch of copies of the image on your desktop. Proceed to the next section.
 
+---
+
 # Optimization
 
 At this point, there will be a bunch of copies of the screenshot sitting on your desktop, each of them compressed with different settings. The compression works in part by limiting how many colors are used in the image, and the file names end with the number of colors. For example:
@@ -102,7 +100,7 @@ Goal: Pick the image with the smallest file size that doesn't look intolerably b
 
 1. Open ImageOptim, make sure Lossy is off (`Tools > Lossy minification` should be unchecked), and then drag in the image. This should shave another 3-10% off the file size.
 
-## Upload
+# Upload
 
 1. Open Transmit
 
