@@ -32,7 +32,6 @@
 1. The Shortcut will ask you for a background color.
     * It autofills with the default grey of the background slider. If you haven't changed the slider position, this is correct.
     * If the simulation has a white background, use `ffffff`.
-    * The Okay button might be grey, but it still works normally.
 
 1. The shortcut will ask if you want to use dithering.
     * For SVGAs, you usually want to say `No`.
