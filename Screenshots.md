@@ -62,8 +62,6 @@
 
 1. Proceed to the [Optimize](#Optimize) step below.
 
----
-
 # Optimize
 
 At this point, there will be a bunch of copies of the screenshot sitting on your desktop, each of them compressed with different settings. The compression works in part by limiting how many colors are used in the image, and the file names end with the number of colors. For example:
