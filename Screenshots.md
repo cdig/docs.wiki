@@ -80,7 +80,7 @@ At this point, there will be a bunch of copies of the screenshot sitting on your
    * `my-screenshot 32.png` – 32 colors
    * etc
 
-Goal: Pick the image with the smallest file size that doesn't look intolerably bad.
+**Goal: Pick the image with the smallest file size that doesn't look intolerably bad.**
 
 1. Open a new Finder window for the Desktop (`⇧ ⌘ D`), to make it easy to flip through the images with the arrow keys.
 
