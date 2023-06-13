@@ -1,7 +1,7 @@
 ### Quick Tips
 * Ivan will do all Video screenshots, because they're tricky.
 * For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut.
-* For Lessons, Puzzles, etc, make your own screenshot by hand.
+* For Lessons, Puzzles, etc, make your own screenshot by hand. Must be exactly `960 x 500`.
 * When optimizing, pick the smallest (least kB) image that doesn't look bad — ideally 20kB or less.
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
@@ -50,13 +50,14 @@
         * [Hydraulic Steering](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/hydraulic-steering/lesson/hydraulic-steering.png)
         * [Fluid Basics (Part 1)](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/fluid-power-basics/lesson/fluid-basics-part-1.png)
 
-1. In Photoshop (or whatever) make a 960 x 500 image, typically with a white background (or whatever best fits the images). Position your images so that they look good.
-    * It's fine to have the artwork stick off the sides or the top. Avoid artwork that sticks off the bottom, because the images will be padded on the bottom for the material title. Examples:
-        * [Good: cut off on right](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/electro-hydraulic-valves/lesson/servo-valves.png)
-        * [Bad: cut off on bottom](https://short-lived.lunchboxsessions.com/screenshot/electrical/connectors/lesson/soldering-basics.png) 
+1. In Photoshop (or whatever) make a 960 x 500 image, typically with a white background (or whatever best fits the artwork). Position your art so that it looks good.
+    * Feel free to get creative here. Rotate things, fade some things out, position characters and objects so it creates a sense of perspective or relative scale. Use Gestalt graphic design principles liberally (repetition, spacing, etc).
+    * It's totally good to have the artwork run right off the sides or the top, cut off at the edges of the image. But avoid artwork that sticks off the bottom, because the images will be padded on the bottom for the material title, so there'll be an awkward edge where the artwork just *stops*. Examples:
+        * [Good: cut off on right edge](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/electro-hydraulic-valves/lesson/servo-valves.png)
+        * [Bad: cut off on bottom edge](https://short-lived.lunchboxsessions.com/screenshot/electrical/connectors/lesson/soldering-basics.png) 
         * Note, these examples are valid as of the time of this writing, but might have changed in the time since.
 
-1. Save as a PNG. The name of the file is important — it needs to be the same as is used in the URL for the learning material. So for example, if there's a Reference named "This Is My Example" in a Session named "Dunk Town", the URL will be:
+1. Save as a PNG. The name of the file is important — it needs to be exactly the same as the name of the material in the URL on LBS. So for example, if there's a Reference named "This Is My Example" in a Session named "Dunk Town", the URL will be:
 
     `https://www.lunchboxsessions.com/materials/dunk-town/this-is-my-example-reference`
 
@@ -64,8 +65,7 @@
 
     `this-is-my-example.png`
 
-    Note that for weirdly named materials with punctuation and stuff, the URL might be non-obvious, so you can't just guess based on the material name. You must grab the actual text from the URL.
-
+    Note that for weirdly named materials with punctuation and stuff, the URL might be non-obvious, so you can't just guess based on the material name. You must grab the exact text from the URL.
 
 1. Open your terminal (eg: Hyper) and type `cdig screenshot `, then drag the PNG you saved into the terminal. Run the command. It should produce a bunch of copies of the image on your desktop.
 
