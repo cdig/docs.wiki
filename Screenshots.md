@@ -41,11 +41,20 @@
 
 1. Proceed to the [Optimize](#Optimize) step below.
 
-# Lesson
+# Lesson, Puzzle, Reference, etc.
 
-1. Pick which artwork you'd like to feature in the screenshot. I usually scroll through the lesson (or whatever) and grab screenshots of images that look cool and seem representative of the content. I usually like to have at least one character and at least one object.
+1. Pick which artwork you'd like to feature in the screenshot.
+    * I usually scroll through and grab screenshots of any art that looks cool and seems representative of the subject matter.
+    * For lessons, it's common to have at least one character and at least one object. For References and Puzzles, it usually suffices to have just some objects.
+    * If you can make the screenshot an entire scene, that sometimes looks really cool. Examples:
+        * [Hydraulic Steering](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/hydraulic-steering/lesson/hydraulic-steering.png)
+        * [Fluid Basics (Part 1)](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/fluid-power-basics/lesson/fluid-basics-part-1.png)
 
 1. In Photoshop (or whatever) make a 960 x 500 image, typically with a white background (or whatever best fits the images). Position your images so that they look good.
+    * It's fine to have the artwork stick off the sides or the top. Avoid artwork that sticks off the bottom, because the images will be padded on the bottom for the material title. Examples:
+        * [Good: cut off on right](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/electro-hydraulic-valves/lesson/servo-valves.png)
+        * [Bad: cut off on bottom](https://short-lived.lunchboxsessions.com/screenshot/electrical/connectors/lesson/soldering-basics.png) 
+        * Note, these examples are valid as of the time of this writing, but might have changed in the time since.
 
 1. Save as a PNG. The name of the file is important — it needs to be the same as is used in the URL for the learning material. So for example, if there's a Reference named "This Is My Example" in a Session named "Dunk Town", the URL will be:
 
