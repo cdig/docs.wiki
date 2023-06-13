@@ -6,7 +6,7 @@
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
 
-## Simulation
+# Simulation
 
 1. In Safari, browse to the material you'd like to screenshot.
     * You must open a material, not just an artifact preview, so that you can get the correct filename for the screenshot.
@@ -39,9 +39,9 @@
     * You might choose `Yes` if you have a lot of big gradients that really suck with the regular settings.
     * You can just double-click your choice from the list — that's faster than clicking the Okay button :)
 
-1. Proceed to the [Optimization](#Optimization) step below.
+1. Proceed to the [Optimize](#Optimize) step below.
 
-## Lesson
+# Lesson
 
 1. Pick which artwork you'd like to feature in the screenshot. I usually scroll through the lesson (or whatever) and grab screenshots of images that look cool and seem representative of the content. I usually like to have at least one character and at least one object.
 
@@ -58,11 +58,13 @@
     Note that for weirdly named materials with punctuation and stuff, the URL might be non-obvious, so you can't just guess based on the material name. You must grab the actual text from the URL.
 
 
-1. Open your terminal (eg: Hyper) and type `cdig screenshot `, then drag the PNG you saved into the terminal. Run the command. It should produce a bunch of copies of the image on your desktop. Proceed to the next section.
+1. Open your terminal (eg: Hyper) and type `cdig screenshot `, then drag the PNG you saved into the terminal. Run the command. It should produce a bunch of copies of the image on your desktop.
+
+1. Proceed to the [Optimize](#Optimize) step below.
 
 ---
 
-# Optimization
+# Optimize
 
 At this point, there will be a bunch of copies of the screenshot sitting on your desktop, each of them compressed with different settings. The compression works in part by limiting how many colors are used in the image, and the file names end with the number of colors. For example:
 
