@@ -142,11 +142,12 @@ Words/phrases that ARE hyphenated:
 * Lead-free solder
 * Meter-in / meter-out (see also the [capitalization](#hyphen-capitalization) rule below)
 * Normally-closed / normally-open
-* Pilot-operated
+* Pilot-operated (also roller-operated, lever-operated, etc. You get the idea.)
 * Pre-charge
 * Solenoid-controlled
 * Spring-loaded
 * Load-lowering, load-holding
+* multi-stage
 
 See also the list of [complex adjectives](#adjectives), which use hyphens in special ways.
 
