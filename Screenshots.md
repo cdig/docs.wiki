@@ -8,13 +8,6 @@
 
 ### Instructions
 
-1. Take a screenshot. Use your mouse to drag out the screenshot selection.
-    * You can hold Spacebar to move the selection.
-    * Aim for a small, uniform amount of padding around all sides.
-    * Don't worry about the aspect ratio — the Shortcut will automatically expand the image to be the right shape.
-    * Screenshot will be captured about ⅓ second after you release the mouse.
-    * If you can leave the colour key out, do it. If it's placed in a way that makes it impossible to exclude while dragging out the screenshot crop, include the entire key. (Don't bisect it — go all in, or all out.)
-
 1. Pick which artwork you'd like to feature in the screenshot.
     * For Simulations, open Settings and turn Labels off. Don't adjust any other controls. The screenshot should resemble the way the simulation will look when you open it. So, don't worry about turning on all of the features, adding a bunch of loads, making it look busy.
     * For cd-module content, I usually scroll through and grab screenshots of any art that looks cool and seems representative of the subject matter.
