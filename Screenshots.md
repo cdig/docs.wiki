@@ -1,57 +1,28 @@
 ### Quick Tips
-* Ivan will do all Video screenshots, because they're tricky.
-* For Simulations, take a screenshot **in Safari** using the `Take LBS Screenshot` Shortcut.
-* For Lessons, Puzzles, etc, make your own screenshot by hand. Must be exactly `960 x 500`.
+* You must open a material, not just an artifact preview, so that you can get the correct filename for the screenshot.
+* For video screenshots, try to source an image from a full-quality render, rather than taking a screenshot of the compressed video.
+* Screenshots must be exactly `960 x 500`.
 * When optimizing, pick the smallest (least kB) image that doesn't look bad — ideally 20kB or less.
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
 
-# Simulation
-
-1. In Safari, browse to the material you'd like to screenshot.
-    * You must open a material, not just an artifact preview, so that you can get the correct filename for the screenshot.
-
-1. Open Settings and turn Labels off.
-    * The text costs a lot of bytes, and just adds clutter at such a small size.
-
-1. Don't adjust any other settings.
-    * The screenshot should resemble the way the simulation will look when you open it.
-    * So, don't worry about turning on all of the features, adding a bunch of loads, making it look busy.
-
-1. Maximize the window and zoom to a nice size to fill the space.
-
-1. Click on the Shortcuts menu in the Mac menu bar, and choose `Take LBS Screenshot`.
-
-1. Use your mouse to drag out the screenshot selection.
+1. Take a screenshot. Use your mouse to drag out the screenshot selection.
     * You can hold Spacebar to move the selection.
     * Aim for a small, uniform amount of padding around all sides.
     * Don't worry about the aspect ratio — the Shortcut will automatically expand the image to be the right shape.
     * Screenshot will be captured about ⅓ second after you release the mouse.
     * If you can leave the colour key out, do it. If it's placed in a way that makes it impossible to exclude while dragging out the screenshot crop, include the entire key. (Don't bisect it — go all in, or all out.)
 
-1. The Shortcut will ask you for a background color.
-    * It autofills with the default grey of the background slider. If you haven't changed the slider position, this is correct.
-    * If the simulation has a white background, use `ffffff`.
-
-1. The shortcut will ask if you want to use dithering.
-    * For SVGAs, you usually want to say `No`.
-    * Dither looks better on images with shading (3D) but bad on flat art (like most of our simulations).
-    * You might choose `Yes` if you have a lot of big gradients that really suck with the regular settings.
-    * You can just double-click your choice from the list — that's faster than clicking the Okay button :)
-
-1. Proceed to the [Optimize](#Optimize) step below.
-
-# Lesson, Puzzle, Reference, etc.
-
 1. Pick which artwork you'd like to feature in the screenshot.
-    * I usually scroll through and grab screenshots of any art that looks cool and seems representative of the subject matter.
+    * For Simulations, open Settings and turn Labels off. Don't adjust any other controls. The screenshot should resemble the way the simulation will look when you open it. So, don't worry about turning on all of the features, adding a bunch of loads, making it look busy.
+    * For cd-module content, I usually scroll through and grab screenshots of any art that looks cool and seems representative of the subject matter.
     * For lessons, it's common to have at least one character and at least one object. For References and Puzzles, it usually suffices to have just some objects.
     * If you can make the screenshot an entire scene, that sometimes looks really cool. Examples:
         * [Hydraulic Steering](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/hydraulic-steering/lesson/hydraulic-steering.png)
         * [Fluid Basics (Part 1)](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/fluid-power-basics/lesson/fluid-basics-part-1.png)
 
-1. In Photoshop (or whatever) make a 960 x 500 image, typically with a white background (or whatever best fits the artwork). Position your art so that it looks good.
-    * Feel free to get creative here. Rotate things, fade some things out, position characters and objects so it creates a sense of perspective or relative scale. Use Gestalt graphic design principles liberally (repetition, spacing, etc).
+1. In Photoshop (or whatever) make a 960 x 500 image, typically with a white background for cd-module stuff (or whatever best fits the artwork) or `#c1c3c7` for simulations.
+    * Position your art so that it looks good. Feel free to get creative here. Rotate things, fade some things out, position characters and objects so it creates a sense of perspective or relative scale. Use Gestalt graphic design principles liberally (repetition, spacing, etc).
     * It's totally good to have the artwork run right off the sides or the top, cut off at the edges of the image. But avoid artwork that sticks off the bottom, because the images will be padded on the bottom for the material title, so there'll be an awkward edge where the artwork just *stops*. Examples:
         * [Good: cut off on right edge](https://short-lived.lunchboxsessions.com/screenshot/hydraulics/electro-hydraulic-valves/lesson/servo-valves.png)
         * [Bad: cut off on bottom edge](https://short-lived.lunchboxsessions.com/screenshot/electrical/connectors/lesson/soldering-basics.png) 
