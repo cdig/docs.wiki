@@ -6,6 +6,8 @@
 * Crunch it with ImageOptim (Lossy compression OFF)
 * Upload to `lunchboxsessions > short-lived > screenshot > [topic] > [session] > [category] > [name].png`
 
+### Instructions
+
 1. Take a screenshot. Use your mouse to drag out the screenshot selection.
     * You can hold Spacebar to move the selection.
     * Aim for a small, uniform amount of padding around all sides.
