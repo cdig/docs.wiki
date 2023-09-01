@@ -44,7 +44,7 @@ Quizzer images live in S3 under: `lunchboxsessions/content/quizzer/[subfolder]`
 
 Images should always be [optimized with ImageOptim](https://github.com/cdig/docs/wiki/Asset-Optimization#2-optimize) before uploading to S3. SVGs are preferred if you're working with vector material.
 
-SVGs should NOT be given extra whitespace to control for sizing anymore. Now we can & should do that directly in the question.
+SVGs should NOT be given extra whitespace to control for sizing anymore. Now we can & should do that directly in the question. ([Link to aspect ratio calculator that Robyn likes](https://andrew.hedges.name/experiments/aspect_ratio/))
 
 All image names should be [versioned](https://github.com/cdig/docs/wiki/Amazon-S3-&-Transmit#versioning), like `image-name.1.jpg`. If you need to change the image, change the version number. This is required due to server-side caching.
 
