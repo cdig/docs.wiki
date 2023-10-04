@@ -11,7 +11,7 @@
 1. Pick which artwork you'd like to feature in the screenshot.
     * For Simulations, open Settings and turn Labels off. Don't adjust any other controls. The screenshot should resemble the way the simulation will look when you open it. So, don't worry about turning on all of the features, adding a bunch of loads, making it look busy.         
         * The top priority for Simulation screenshots is to help the user recognize what they are about to open. If the simulation is small enough that you can show the entire thing, great. If it's so large that showing the full system will just be visual noise, zoom in and show as much you can, preferably of a unique or recognizable part of it.
-<img src="https://lunchboxsessions.s3.amazonaws.com/static/github-lbs-wiki-screenshots/screenshot-like-this.png" alt="Visually interesting but recognizable" title="This looks good">
+            * [Good Idea](https://lunchboxsessions.s3.amazonaws.com/static/github-lbs-wiki-screenshots/screenshot-like-this.png" )
             * [Bad Idea](https://lunchboxsessions.s3.amazonaws.com/static/github-lbs-wiki-screenshots/screenshot-not-like-this.png)
         * Try to keep it aesthetically pleasing. E.g. try to have a little padding around parts that don't cut off, aim for good composition, etc.
         * Don't zoom in so closely that the screenshot starts to resemble the Lesson screenshots, with their large symbols.
