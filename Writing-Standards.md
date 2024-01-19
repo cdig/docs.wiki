@@ -194,6 +194,7 @@ These two words tend to be used interchangeably. To avoid confusion, we have ado
 * Onboard (specific usage - "Proportional directional valves with onboard electronics" as per Eaton. Other usages might still be two words. )
 * Flow meter
 * Swash plate (as per Eaton, Bosch Rexroth and Danfoss documents.)
+* Load sense
 
 <br>
 
