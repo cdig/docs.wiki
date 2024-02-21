@@ -110,6 +110,9 @@ It'd be nice for users to be able to submit feedback in-context, like they can d
 EG: if they see an incorrect formula. This could be developed similar to the comments system on medium, where people can choose to respond to a particular thing, and other people can see their comments. If someone asks a question, Carl or Mark could respond with an answer. This would be like a web forum, but using our very content instead of the different boards/threads.
 [This GDC talk about Subnautica](https://youtu.be/fkjY_R7zQsM?t=855) showed a good example of how to collect user feedback, how to make great use of the info you get from user feedback, what the merits of doing so are, etc.
 
+### Feedback of any kind
+Even just a form - something to allow feedback from LBS users on all of our materials, not just the lessons.
+
 
 ### Messaging
 It'd be helpful (and reasonably straightforward) to add a messaging system to LBS. This would obviate the need for people to go to their email for support inquiries, or to offer feedback about content.
