@@ -195,6 +195,7 @@ These two words tend to be used interchangeably. To avoid confusion, we have ado
 * Flow meter
 * Swash plate (as per Eaton, Bosch Rexroth and Danfoss documents.)
 * Load sense
+* Work Port (As per Parker Hannifin catalog. They also capitalize it as a proper noun, so we should too.)
 
 <br>
 
