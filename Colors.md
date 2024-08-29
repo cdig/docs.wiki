@@ -27,7 +27,7 @@ maroon: hsl(359,  65%, 40%) #A82426
 
 #### HYDRAULIC PRESSURE COLORS
 ```
-atmospheric-pressure: #00F
+atmospheric-pressure: #09F
 no-pressure: #00F
 low-pressure: #FF0
 medium-pressure: #F70
