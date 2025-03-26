@@ -148,6 +148,7 @@ Words/phrases that ARE hyphenated:
 * Spring-loaded
 * Load-lowering, load-holding
 * multi-stage
+* de-energize
 
 See also the list of [complex adjectives](#adjectives), which use hyphens in special ways.
 
