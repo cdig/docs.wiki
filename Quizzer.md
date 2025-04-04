@@ -35,6 +35,8 @@ Quizzer automatically recognizes "True" and "False" answers, and does not shuffl
 
 ### Formatting
 Simple inline html like `<b>` is available for questions and answers, but make sure that formatting is never vital. It may not be included in translations to other languages, so don't use it in a way that's essential to the question.
+### Saving
+All save buttons are not created equally. Make sure to use the save button in the Tests column if you have made a change in that column! This might be true for all of the saves - use the one in the box where you've made changes! 
 
 <br>
 
