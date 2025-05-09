@@ -149,6 +149,7 @@ Words/phrases that ARE hyphenated:
 * Load-lowering, load-holding
 * multi-stage
 * de-energize
+* re-seat (as in a valve poppet)
 
 See also the list of [complex adjectives](#adjectives), which use hyphens in special ways.
 
