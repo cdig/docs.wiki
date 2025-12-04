@@ -177,6 +177,7 @@ For most things, we use the American spelling. Let the following lists guide you
 * Gauge
 * LEDs (plural)
 * Incompressible
+* PLC (Always capitalize it)
 
 #### Spellings/Words We Don't Use
 * Inflamable
