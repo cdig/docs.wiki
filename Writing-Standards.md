@@ -96,7 +96,10 @@ Abbreviations are always capitalized. For instance, NO and NC (normally-open and
 
 Units are not abbreviations, and have [their own rules](#units-of-measurement).
 
-If you have more specific questions about abbreviations, check out [Our Langauges](https://www.noslangues-ourlanguages.gc.ca/en/writing-tips-plus/abbreviations-acronyms-and-initialisms) and do their thing.
+###A or An?
+Use the article that works with how it sounds when read aloud. So "an NO button", not "a NO button". (Assuming we pronounce it as, "An en-oh button", not as the word "no".)
+
+If you have more specific questions about abbreviations or initialisms, check out [Our Langauges](https://www.noslangues-ourlanguages.gc.ca/en/writing-tips-plus/abbreviations-acronyms-and-initialisms) and do their thing.
 
 <br>
 
